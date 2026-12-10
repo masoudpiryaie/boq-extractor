@@ -54,3 +54,16 @@ class BoQItem(BaseModel):
     @classmethod
     def _unit(cls, v):
         return normalize_unit(v)
+    
+    
+
+class ReviewRow(BaseModel):
+    position: str
+    section: str = ""
+    kurztext: str = ""
+    menge: Optional[float] = None
+    einheit: Optional[str] = None
+    flags: list[str] = []
+    needs_review: bool = False
+    baseline: Optional[BoQItem] = None
+    llm: Optional[BoQItem] = None

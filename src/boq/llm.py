@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 from typing import Callable, Optional
 
 from pydantic import BaseModel, ValidationError
@@ -30,7 +31,11 @@ placeholders. If a quantity or unit is not in the text, use null.
 
 MAX_BODY = 2500
 TAIL = 300
+RETRY_CODES = {429, 500, 503, 504}  # transient API errors worth retrying
 
+
+class LLMUnavailable(RuntimeError):
+    """The model API kept failing after retries (overload, rate limit, outage)."""
 
 class LLMItem(BaseModel):
     position: str
@@ -73,7 +78,7 @@ def extract(segments: list[Segment], call: Callable[[str], str], batch_size: int
         batch = segments[i : i + batch_size]
         try:
             parsed = parse_response(call(build_prompt(batch)))
-        except (json.JSONDecodeError, ValueError) as exc:
+        except (json.JSONDecodeError, ValueError, LLMUnavailable) as exc:
             print(f"llm: batch {i // batch_size} failed: {exc}", file=sys.stderr)
             continue
         for it in parsed:
@@ -88,11 +93,14 @@ def extract(segments: list[Segment], call: Callable[[str], str], batch_size: int
     return results
 
 
-def gemini_call(model: Optional[str] = None) -> Callable[[str], str]:
-    """Build a `call` function backed by the Gemini API (structured JSON output, temperature 0)."""
+def gemini_call(model: Optional[str] = None, retries: int = 5, base_delay: float = 2.0) -> Callable[[str], str]:
+    """Build a `call` function backed by the Gemini API (structured JSON output, temperature 0).
+
+    Transient errors (429/500/503/504) are retried with exponential backoff: 2s, 4s, 8s, ...
+    """
     from dotenv import load_dotenv
     from google import genai
-    from google.genai import types
+    from google.genai import errors, types
 
     load_dotenv()
     model = model or os.environ.get("GEMINI_MODEL")
@@ -104,7 +112,22 @@ def gemini_call(model: Optional[str] = None) -> Callable[[str], str]:
     )
 
     def call(prompt: str) -> str:
-        return client.models.generate_content(model=model, contents=prompt, config=config).text
+        for attempt in range(retries + 1):
+            try:
+                text = client.models.generate_content(model=model, contents=prompt, config=config).text
+            except errors.APIError as exc:
+                if exc.code not in RETRY_CODES:
+                    raise
+                if attempt == retries:
+                    raise LLMUnavailable(f"Gemini API error {exc.code} after {retries} retries") from exc
+                delay = base_delay * 2 ** attempt
+                print(f"llm: API error {exc.code}, retry {attempt + 1}/{retries} in {delay:.0f}s", file=sys.stderr)
+                time.sleep(delay)
+                continue
+            if not text:
+                raise ValueError("empty model response")  # e.g. blocked output; extract() skips this batch
+            return text
+        raise LLMUnavailable("unreachable")  # keeps type checkers happy
 
     return call
 

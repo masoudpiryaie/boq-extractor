@@ -1,6 +1,6 @@
 import json
 
-from boq.llm import build_prompt, compact, extract, parse_response
+from boq.llm import LLMUnavailable, build_prompt, compact, extract, parse_response
 from boq.segment import Segment
 
 SEGS = [
@@ -44,3 +44,11 @@ def test_compact_keeps_quantity_line_of_long_text():
 def test_prompt_contains_all_positions():
     p = build_prompt(SEGS)
     assert "###POSITION 01.01.0010" in p and "###POSITION 01.01.0020" in p
+
+
+
+def test_unavailable_batch_is_skipped_not_fatal():
+    def flaky(prompt):
+        raise LLMUnavailable("503")
+
+    assert extract(SEGS, flaky) == []

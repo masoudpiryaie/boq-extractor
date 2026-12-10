@@ -15,6 +15,6 @@ Ohne Menge MLV-ERD_01060030 Text ohne Mengenzeile.
 
 def test_parse_text():
     a, b, c = parse_text(TEXT)
-    assert a == {"position": "01.06.0010", "kurztext": "Oberboden abtragen", "menge": 120.5, "einheit": "m³"}
-    assert (b["menge"], b["einheit"]) == (1.0, "psch")
-    assert (c["menge"], c["einheit"]) == (None, None)
+    assert (a.position, a.kurztext, a.menge, a.einheit) == ("01.06.0010", "Oberboden abtragen", 120.5, "m3")
+    assert (b.menge, b.einheit) == (1.0, "psch")
+    assert (c.menge, c.einheit) == (None, None)

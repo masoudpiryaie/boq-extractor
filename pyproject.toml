@@ -7,7 +7,7 @@ name = "boq-extractor"
 version = "0.1.0"
 description = "Extract line items from German construction bills of quantities (Leistungsverzeichnis)"
 requires-python = ">=3.10"
-dependencies = ["pymupdf>=1.24"]
+dependencies = ["pymupdf>=1.24", "pydantic>=2.7"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

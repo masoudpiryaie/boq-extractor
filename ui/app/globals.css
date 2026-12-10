@@ -118,3 +118,69 @@ input.unit {
   font-family: ui-monospace, monospace;
   white-space: nowrap;
 }
+.search {
+  min-width: 220px;
+}
+select {
+  font: inherit;
+  padding: 5px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+.error {
+  color: #b91c1c;
+}
+.progress {
+  height: 8px;
+  background: var(--line);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 12px 0 4px;
+}
+.progress-fill {
+  height: 100%;
+  background: #16a34a;
+}
+button.link {
+  border: none;
+  background: none;
+  padding: 0;
+  margin-top: 4px;
+  color: var(--edit-fg);
+  text-decoration: underline;
+  font-size: 12px;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+input.bad {
+  border-color: #b91c1c;
+}
+.filebtn {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.filebtn input {
+  display: none;
+}
+tr.sourcerow td {
+  background: #fff;
+}
+pre.source {
+  margin: 0;
+  white-space: pre-wrap;
+  font:
+    12px/1.5 ui-monospace,
+    monospace;
+  max-height: 260px;
+  overflow: auto;
+}
+pre.source mark {
+  background: #fde68a;
+}

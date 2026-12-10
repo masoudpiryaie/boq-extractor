@@ -65,5 +65,6 @@ class ReviewRow(BaseModel):
     einheit: Optional[str] = None
     flags: list[str] = []
     needs_review: bool = False
+    source_text: str = ""
     baseline: Optional[BoQItem] = None
     llm: Optional[BoQItem] = None

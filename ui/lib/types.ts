@@ -13,6 +13,7 @@ export type Row = {
   einheit: string | null;
   flags: string[];
   needs_review: boolean;
+  source_text?: string;
   baseline: Item | null;
   llm: Item | null;
 };

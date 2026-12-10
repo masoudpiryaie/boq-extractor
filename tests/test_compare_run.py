@@ -61,3 +61,16 @@ def test_run_pipeline_without_and_with_llm():
     assert rows["01.01.0010"]["flags"] == []
     assert rows["01.01.0020"]["flags"] == ["menge_mismatch"]
     assert res["stats"]["flags"]["menge_mismatch"] == 1
+
+    
+
+def test_rows_carry_their_source_text():
+    res = run_pipeline(TEXT)
+    rows = {r["position"]: r for r in res["rows"]}
+    assert "120,5" in rows["01.01.0010"]["source_text"]
+    assert all(r["source_text"] for r in res["rows"])
+
+
+def test_review_without_sources_keeps_empty_source_text():
+    rows = review([b("01.01.0010", 1, "m3")])
+    assert rows[0].source_text == ""

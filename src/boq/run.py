@@ -20,9 +20,13 @@ from .segment import segment
 
 
 def run_pipeline(text: str, call: Optional[Callable[[str], str]] = None, batch_size: int = 8) -> dict:
+    segments = segment(text)
     baseline = parse_text(text)
-    llm = extract(segment(text), call, batch_size) if call else None
-    rows = review(baseline, llm)
+    llm = extract(segments, call, batch_size) if call else None
+    sources: dict[str, str] = {}
+    for seg in segments:
+        sources.setdefault(seg.position, seg.text)  # first occurrence wins for duplicated positions
+    rows = review(baseline, llm, sources)
     flag_counts = Counter(f for r in rows for f in r.flags)
     return {
         "stats": {

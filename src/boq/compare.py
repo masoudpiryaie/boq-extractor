@@ -13,8 +13,16 @@ def _same(a: Optional[float], b: Optional[float]) -> bool:
     return abs(a - b) < 1e-9
 
 
-def review(baseline: list[BoQItem], llm: Optional[list[BoQItem]] = None) -> list[ReviewRow]:
-    """One row per source position. Final values come from the LLM when available, else the baseline."""
+def review(
+    baseline: list[BoQItem],
+    llm: Optional[list[BoQItem]] = None,
+    sources: Optional[dict[str, str]] = None,
+) -> list[ReviewRow]:
+    """One row per source position. Final values come from the LLM when available, else the baseline.
+
+    `sources` maps position -> original text, so a reviewer can check a value against the document.
+    """
+    sources = sources or {}
     llm_by_pos = {i.position: i for i in (llm or [])}
     dupes = {p for p, c in Counter(i.position for i in baseline).items() if c > 1}
     seen: set[str] = set()
@@ -43,7 +51,7 @@ def review(baseline: list[BoQItem], llm: Optional[list[BoQItem]] = None) -> list
         rows.append(ReviewRow(
             position=b.position, section=b.section, kurztext=final.kurztext or b.kurztext,
             menge=final.menge, einheit=final.einheit, flags=flags,
-            needs_review=bool(flags), baseline=b, llm=l,
+            needs_review=bool(flags), source_text=sources.get(b.position, ""), baseline=b, llm=l,
         ))
     # positions the LLM returned that do not exist in the source text = likely hallucinations
     for pos, l in llm_by_pos.items():

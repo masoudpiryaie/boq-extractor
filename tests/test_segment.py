@@ -44,3 +44,22 @@ def test_chapter_notes_do_not_leak_into_previous_position():
     segs = segment(text)
     assert [s.position for s in segs] == ["01.14.0010", "01.14.0020"]
     assert "Hinweis" not in segs[0].text
+
+
+
+
+def test_heading_after_chapter_note():
+    text = """01.03. Revisionsdokumente
+01.03.0010. TLK-Name: DB Netz/40, TLK-Nr.: 01.03.0010.
+Plan MLV-FSB_01030010 Plan.
+1,000 psch ......... .........
+02. Gleichstrom-Anlage
+TLK-Name: DB Netz/40, TLK-Nr.: 02. Hinweis zum Kapitel.
+02.01. Kabel und Zubehör
+TLK-Name: DB Netz/40, TLK-Nr.: 02.01. Hinweis.
+02.01.0010. TLK-Name: DB Netz/40, TLK-Nr.: 02.01.0010.
+Kabel MLV-FSB_02010010 Kabel.
+0,000 m ......... .........
+"""
+    segs = segment(text)
+    assert segs[1].section == "02.01. Kabel und Zubehör"    

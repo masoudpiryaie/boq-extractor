@@ -39,7 +39,8 @@ def segment(text: str) -> list[Segment]:
         end = starts[i + 1].start() if i + 1 < len(starts) else len(text)
         cut = next((f for f in foreign if m.end() <= f < end), end)
         body = text[m.end():cut]
-        next_section = _last_heading(body)  # a heading at the tail belongs to the NEXT position
+        # search the uncut chunk: the heading may come after a chapter note
+        next_section = _last_heading(text[m.end():end])
         body = HEADING.sub("", body).strip()
         segments.append(Segment(position=m.group(1), section=section, text=body))
         if next_section:

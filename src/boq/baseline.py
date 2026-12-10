@@ -14,7 +14,7 @@ from .segment import Segment, segment
 TLK_HEAD = re.compile(r"^.{0,200}?TLK-Nr\.:\s*\d{2}(?:\.\d{2})+\.\d{3,4}\.?", re.S)
 # last line of a position: "120,5 m3 ......... ........."
 QTY = re.compile(r"([\d.]*\d,\d+|\d+)\s+(\S+)\s+\.{5,}")
-MLV_ID = re.compile(r"\bMLV-[A-Za-z]+_\d+\b")
+MLV_ID = re.compile(r"\bMLV-\s*[A-Za-z]+_\d+\b")
 
 
 def parse_segment(seg: Segment) -> BoQItem:

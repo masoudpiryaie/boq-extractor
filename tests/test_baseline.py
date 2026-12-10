@@ -19,3 +19,15 @@ def test_parse_text():
     assert (b.menge, b.einheit) == (1.0, "psch")
     assert (c.menge, c.einheit) == (None, None)
     assert a.section == "01.06. Oberboden"
+
+
+
+
+def test_mlv_id_with_space_is_cut_from_kurztext():
+    text = """01.17. Stützwand
+01.17.0120. TLK-Name: DB Netz/100, TLK-Nr.: 01.17.0120.
+Stützwand aus Betonfertigteilen MLV- Erd_01170120 Systemkomponenten.
+1,000 m2 ......... .........
+"""
+    (a,) = parse_text(text)
+    assert a.kurztext == "Stützwand aus Betonfertigteilen"

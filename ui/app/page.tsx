@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { download, finalRows, toCsv } from "@/lib/export";
 import { flagHint, flagLabel } from "@/lib/flags";
+import PdfUpload from "./PdfUpload";
 import type { Decision, Edit, Results, Row } from "@/lib/types";
 
 const fmt = (m: number | null, u: string | null) =>
@@ -36,7 +37,9 @@ export default function Page() {
           : Promise.reject(new Error(`results.json: HTTP ${r.status}`)),
       )
       .then((t) => setData(parseResults(t)))
-      .catch((e: Error) => setError(e.message))
+      .catch(() => {
+        /* no default results.json*/
+      })
       .finally(() => setLoading(false));
   }, []);
 
@@ -78,14 +81,18 @@ export default function Page() {
     );
   }, [data, onlyFlagged, flag, section, query]);
 
+  function accept(results: Results) {
+    setData(results);
+    setError(null);
+    setFlag("");
+    setSection("");
+    setQuery("");
+  }
+
   async function onFile(file: File | undefined) {
     if (!file) return;
     try {
-      setData(parseResults(await file.text()));
-      setError(null);
-      setFlag("");
-      setSection("");
-      setQuery("");
+      accept(parseResults(await file.text()));
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
     }
@@ -102,17 +109,17 @@ export default function Page() {
     return (
       <main>
         <h1>BoQ review</h1>
-        <p>Choose the results file created by the pipeline.</p>
+        <p>Upload a Leistungsverzeichnis (PDF) to extract its positions.</p>
+        <PdfUpload onData={accept} onError={setError} />
+        {error && <p className="error">{error}</p>}
         <p className="muted">
-          Create it with <code>python -m boq.run data/your.pdf</code> and pick{" "}
-          <code>out/results.json</code> below.
+          Or open a results file created with <code>python -m boq.run</code>:
         </p>
         <input
           type="file"
           accept="application/json,.json"
           onChange={(e) => onFile(e.target.files?.[0])}
         />
-        {error && <p className="error">{error}</p>}
       </main>
     );
 
@@ -178,8 +185,13 @@ export default function Page() {
         </label>
       </div>
       <div className="bar">
+        <PdfUpload
+          onData={accept}
+          onError={setError}
+          label="Upload another PDF"
+        />
         <label className="filebtn">
-          Load another file
+          Open results.json
           <input
             type="file"
             accept="application/json,.json"

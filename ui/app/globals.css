@@ -184,3 +184,19 @@ pre.source {
 pre.source mark {
   background: #fde68a;
 }
+.upload {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.filebtn.primary {
+  background: var(--fg);
+  color: #fff;
+  border-color: var(--fg);
+}
+.filebtn.disabled {
+  opacity: 0.6;
+  cursor: progress;
+}

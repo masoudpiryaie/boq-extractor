@@ -200,3 +200,10 @@ pre.source mark {
   opacity: 0.6;
   cursor: progress;
 }
+.notice {
+  color: #92400e;
+  background: #fef3c7;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 13px;
+}

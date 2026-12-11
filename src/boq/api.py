@@ -18,7 +18,8 @@ from .llm import gemini_call
 from .pdf_text import read_pages
 from .run import run_pipeline
 
-MAX_BYTES = 50 * 1024 * 1024  # LV PDFs are a few MB; refuse anything absurd
+MAX_MB = 10  # LV PDFs are a few MB; keep the demo server small
+MAX_BYTES = MAX_MB * 1024 * 1024
 
 load_dotenv()
 app = FastAPI(title="BoQ extractor")
@@ -33,7 +34,12 @@ app.add_middleware(
 
 
 def llm_configured() -> bool:
-    return bool(os.environ.get("GEMINI_API_KEY") and os.environ.get("GEMINI_MODEL"))
+    """Gemini is OFF unless the server owner opts in with BOQ_ENABLE_LLM=1 (and has a key and model)."""
+    return (
+        os.environ.get("BOQ_ENABLE_LLM") == "1"
+        and bool(os.environ.get("GEMINI_API_KEY"))
+        and bool(os.environ.get("GEMINI_MODEL"))
+    )
 
 
 @app.get("/health")
@@ -50,17 +56,17 @@ def extract_pdf(
 ) -> dict:
     data = file.file.read(MAX_BYTES + 1)
     if len(data) > MAX_BYTES:
-        raise HTTPException(413, "File is larger than 50 MB.")
+        raise HTTPException(413, f"File is larger than {MAX_MB} MB.")
     if not data.startswith(b"%PDF"):
         raise HTTPException(400, "This is not a PDF file.")
 
     call = None
     if use_llm:
         if not llm_configured():
-            raise HTTPException(400, "LLM is not configured: set GEMINI_API_KEY and GEMINI_MODEL in .env and restart the API.")
+            raise HTTPException(400, "The LLM is switched off on this server. Set BOQ_ENABLE_LLM=1, GEMINI_API_KEY and GEMINI_MODEL to enable it.")
         call = gemini_call(model or None)
 
-    with tempfile.TemporaryDirectory() as tmp:
+    with tempfile.TemporaryDirectory() as tmp:  # the uploaded file is deleted when this block ends
         path = Path(tmp) / "upload.pdf"
         path.write_bytes(data)
         try:

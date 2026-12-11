@@ -110,8 +110,14 @@ export default function Page() {
       <main>
         <h1>BoQ review</h1>
         <p>Upload a Leistungsverzeichnis (PDF) to extract its positions.</p>
-        <PdfUpload onData={accept} onError={setError} />
-        {error && <p className="error">{error}</p>}
+        <PdfUpload
+          onStart={() => setError(null)}
+          onData={accept}
+          onError={setError}
+        />
+        {error && (
+          <p className="error">{error} The previous result is still shown.</p>
+        )}
         <p className="muted">
           Or open a results file created with <code>python -m boq.run</code>:
         </p>
@@ -186,6 +192,7 @@ export default function Page() {
       </div>
       <div className="bar">
         <PdfUpload
+          onStart={() => setError(null)}
           onData={accept}
           onError={setError}
           label="Upload another PDF"

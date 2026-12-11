@@ -1,0 +1,3431 @@
+{
+  "source": "i-Sicherungs-Einzelausschreibung-PDF-moved-from-sh_261206_152441.pdf",
+  "stats": {
+    "positions": 128,
+    "needs_review": 45,
+    "with_llm": true,
+    "flags": {
+      "unit_not_allowed": 45
+    }
+  },
+  "rows": [
+    {
+      "position": "01.01.0010",
+      "section": "01.01. Sicherungsaufsicht",
+      "kurztext": "Einsatz Sicherungsaufsicht",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.01.0010.\nEinsatz Sicherungsaufsicht MLV-SLE_01010010\nStundenverrechnungssatz je Arbeitsstunde,\nSicherungsaufsicht.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "01.01.0010",
+        "kurztext": "Einsatz Sicherungsaufsicht",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.01.0010",
+        "kurztext": "Einsatz Sicherungsaufsicht",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.01.0020",
+      "section": "01.01. Sicherungsaufsicht",
+      "kurztext": "Zul. Sicherungsaufsicht, Nebenkosten",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.01.0020.\nZul. Sicherungsaufsicht, Nebenkosten MLV-SLE_01010020\nVerrechnungssatz als Zulage für Nebenkosten,\nSicherungsaufsicht,\n(Abrechnung: Summe von Anzahl Mitarbeiter X Anzahl\nSchichten, Schichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "01.01.0020",
+        "kurztext": "Zul. Sicherungsaufsicht, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.01.0020",
+        "kurztext": "Zul. Sicherungsaufsicht, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.01.0030",
+      "section": "01.01. Sicherungsaufsicht",
+      "kurztext": "Zul. Sicherungsaufsicht, Nachtarbeit",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.01.0030.\nZul. Sicherungsaufsicht, Nachtarbeit MLV-SLE_01010030\nVerrechnungssatz als Zulage bei Nachtarbeit,\nSicherungsaufsicht.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "01.01.0030",
+        "kurztext": "Zul. Sicherungsaufsicht, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.01.0030",
+        "kurztext": "Zul. Sicherungsaufsicht, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.01.0040",
+      "section": "01.01. Sicherungsaufsicht",
+      "kurztext": "Zul. Sicherungsaufsicht, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.01.0040.\nZul. Sicherungsaufsicht, Sonntag MLV-SLE_01010040\n Verrechnungssatz als Zulage bei Arbeiten an Sonntagen\nSicherungsaufsicht.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "01.01.0040",
+        "kurztext": "Zul. Sicherungsaufsicht, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.01.0040",
+        "kurztext": "Zul. Sicherungsaufsicht, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.01.0050",
+      "section": "01.01. Sicherungsaufsicht",
+      "kurztext": "Zul. Sicherungsaufsicht, gesetzlicher Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.01.0050.\nZul. Sicherungsaufsicht, gesetzlicher Feiertag MLV-SLE_01010050\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen,\nSicherungsaufsicht.\n1,000 h\n.........................\n.........................\nSicherungsaufsicht\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "01.01.0050",
+        "kurztext": "Zul. Sicherungsaufsicht, gesetzlicher Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.01.0050",
+        "kurztext": "Zul. Sicherungsaufsicht, gesetzlicher Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.01. Sicherungsaufsicht",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.02.0010",
+      "section": "01.02. Sicherungspersonale",
+      "kurztext": "Einsatz Sicherungspersonal",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.02.0010.\nEinsatz Sicherungspersonal MLV-SLE_01020010\nStundenverrechnungssatz je Arbeitsstunde,\nSicherungs-, Absperr- und Überwachungsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "01.02.0010",
+        "kurztext": "Einsatz Sicherungspersonal",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.02.0010",
+        "kurztext": "Einsatz Sicherungspersonal",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.02.0020",
+      "section": "01.02. Sicherungspersonale",
+      "kurztext": "Zulage Sicherungspersonal, Nebenkost.",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.02.0020.\nZulage Sicherungspersonal, Nebenkost. MLV-SLE_01020020\nVerrechnungssatz als Zulage für Nebenkosten,\nSicherungs-, Absperr- und Überwachungsposten.\n(Abrechnung: Summe von Anzahl Mitarbeiter X Anzahl\nSchichten, Schichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "01.02.0020",
+        "kurztext": "Zulage Sicherungspersonal, Nebenkost.",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "01.02. Sicherungspersonale",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.02.0020",
+        "kurztext": "Zulage Sicherungspersonal, Nebenkost.",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "01.02. Sicherungspersonale",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.02.0030",
+      "section": "01.02. Sicherungspersonale",
+      "kurztext": "Zulage Sicherungspersonal, Nachtarb.",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.02.0030.\nZulage Sicherungspersonal,  Nachtarb. MLV-SLE_01020030\nVerrechnungssatz als Zulage bei Nachtarbeit,\nSicherungs-, Absperr- und Überwachungsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "01.02.0030",
+        "kurztext": "Zulage Sicherungspersonal, Nachtarb.",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.02.0030",
+        "kurztext": "Zulage Sicherungspersonal, Nachtarb.",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.02.0040",
+      "section": "01.02. Sicherungspersonale",
+      "kurztext": "Zulage Sicherungspersonal, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.02.0040.\nZulage Sicherungspersonal, Sonntag MLV-SLE_01020040\n Verrechnungssatz als Zulage bei Arbeiten an Sonntagen\nSicherungs-, Absperr- und Überwachungsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "01.02.0040",
+        "kurztext": "Zulage Sicherungspersonal, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.02.0040",
+        "kurztext": "Zulage Sicherungspersonal, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.02.0050",
+      "section": "01.02. Sicherungspersonale",
+      "kurztext": "Zulage Sicherungspersonal, Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.02.0050.\nZulage Sicherungspersonal, Feiertag MLV-SLE_01020050\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen,\nSicherungs-, Absperr- und Überwachungsposten.\n1,000 h\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\nSicherungspersonale\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "01.02.0050",
+        "kurztext": "Zulage Sicherungspersonal, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.02.0050",
+        "kurztext": "Zulage Sicherungspersonal, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "01.02. Sicherungspersonale",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.03.0010",
+      "section": "01.03. Akustischer Warnsignalgeber",
+      "kurztext": "fernbedienbarer akustischer Warnsignalgeber",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.03.0010.\nfernbedienbarer akustischer Warnsignalgeber MLV-SLE_01030010\nHandbetriebene, fernbedienbare akustische Warnsignalgeber\nmit 126 dB (A), bei konventioneller Sicherung, einschließlich\nerforderlicher Energiebevorratung und An- und Abtransport,\nvorhalten und betreiben,\n(Abrechnung: Summe Warngeber Stück x  Anzahl Tage = (d)).\n1,000 d\n.........................\n.........................\nAkustischer Warnsignalgeber\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "01.03.0010",
+        "kurztext": "fernbedienbarer akustischer Warnsignalgeber",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "01.03. Akustischer Warnsignalgeber",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.03.0010",
+        "kurztext": "fernbedienbarer akustischer Warnsignalgeber",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "01.03. Akustischer Warnsignalgeber",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "01.04.0010",
+      "section": "01.04. Sonstiges",
+      "kurztext": "Sichtbare Abgrenzung auf-/abbauen, betreiben",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 01.04.0010.\nSichtbare Abgrenzung auf-/abbauen, betreiben MLV-SLE_01040010\nSichtbare Abgrenzung gem. DGUV Regel 101-024,\n auf Anordnung der für den Bahnbetrieb zuständigen\nStelle (BzS) auf-/abbauen, vorhalten, betreiben.\n Ausschließlich zur Kennzeichnung des Gefahrenbereiches\n durch eine Kette aus nicht leitendem Material in der\nFarbe rot-weiß, inkl. geeigneter Befestigungsmittel,\nBefestigung in einer Höhe von 76 cm bis 110 cm ü.\nGelände.\n1,000 m\n.........................\n.........................\nSonstiges\n.........................\nSicherungsaufsicht und Sicherun..\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\n02.\ntechnische Sicherung",
+      "baseline": {
+        "position": "01.04.0010",
+        "kurztext": "Sichtbare Abgrenzung auf-/abbauen, betreiben",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "01.04. Sonstiges",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "01.04.0010",
+        "kurztext": "Sichtbare Abgrenzung auf-/abbauen, betreiben",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "01.04. Sonstiges",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0010",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0010.\nFA, auf-/abbauen MLV-SLE_02010010\nFeste Absperrung auf- und abbauen,\nzugelassenes System bis 160 km/h, einschließlich\nAn- und Abtransport.\n(Abrechnung: Aufbaulänge FA (m)).\n1,000 m\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0010",
+        "kurztext": "FA, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0010",
+        "kurztext": "FA, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0020",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, vorhalten u. betreiben",
+      "menge": 1.0,
+      "einheit": "md",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0020.\nFA, vorhalten u. betreiben MLV-SLE_02010020\n Feste Absperrung\nder Pos. ' '\nvorhalten und betreiben,\n(Abrechnung:\nje Meter Aufbaulänge FA (m) X Anzahl Tag (d) = (md)).\n1,000 md\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0020",
+        "kurztext": "FA, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0020",
+        "kurztext": "FA, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0030",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, vollständig isoliert, auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0030.\nFA, vollständig isoliert, auf-/abbauen MLV-SLE_02010030\nFeste Absperrung, vollständig isoliert (S-Bahn Hamburg,\nBerlin),\nauf- und abbauen, zugelassenes System bis 160 km/h,\neinschließlich An- und Abtransport,\n(Abrechnung: Aufbaulänge FA (m)).\n1,000 m\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0030",
+        "kurztext": "FA, vollständig isoliert, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0030",
+        "kurztext": "FA, vollständig isoliert, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0040",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, vollständig isoliert, vorhalten u. betreiben",
+      "menge": 1.0,
+      "einheit": "md",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0040.\nFA, vollständig isoliert, vorhalten u. betreiben MLV-SLE_02010040\nFeste Absperrung, vollständig isoliert (S-Bahn Hamburg,\nBerlin),\nder Pos. ' ' vorhalten und betreiben,\n(Abrechnung:\nje Meter Aufbaulänge FA (m) X Anzahl Tag (d) = (md)).\n1,000 md\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.01.0040",
+        "kurztext": "FA, vollständig isoliert, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0040",
+        "kurztext": "FA, vollständig isoliert, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0050",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, im Bauablauf ab- und aufbauen",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0050.\nFA, im Bauablauf ab- und aufbauen MLV-SLE_02010050\n Aufgebaute Feste Absperrung\nder Pos. ' '\nim Bauablauf ab- und aufbauen, außerhalb des\nLichtraumprofils vor Ort ablegen.\n(Abrechnung: Länge der ab-/aufzubauende FA (m)).\n1,000 m\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0050",
+        "kurztext": "FA, im Bauablauf ab- und aufbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0050",
+        "kurztext": "FA, im Bauablauf ab- und aufbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0060",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, umsetzen bis 500m Baustellentransport",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0060.\nFA, umsetzen bis 500m Baustellentransport  MLV-SLE_02010060\n Feste Absperrung\nder Pos. ' ' umsetzen,\nBaustellentransport bis 500 m,\n(Abrechnung: Aufbaulänge FA (m)).\n1,000 m\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0060",
+        "kurztext": "FA, umsetzen bis 500m Baustellentransport",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0060",
+        "kurztext": "FA, umsetzen bis 500m Baustellentransport",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0070",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, Weichenfüße auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0070.\nFA, Weichenfüße auf-/abbauen MLV-SLE_02010070\n Weichenfüße bei durchgehender Festen Absperrung im\nWeichenbereich auf- und abbauen,\nEinsatz bis Weichenradius R ' ',\nWeichenbauformen ' ',\n(Abrechnung: Summe von Anzahl Weichen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0070",
+        "kurztext": "FA, Weichenfüße auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0070",
+        "kurztext": "FA, Weichenfüße auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0080",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "FA, Weichenfüße vorhalten u. betreiben",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0080.\nFA, Weichenfüße vorhalten u. betreiben MLV-SLE_02010080\n Weichenfüße bei durchgehender Festen Absperrung im\nWeichenbereich vorhalten und betreiben,\nEinsatz bis Weichenradius R ' ',\nWeichenbauformen ' ',\n(Abrechnung: Summe von Weichen Stück x Anzahl Tage = (d)).\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.01.0080",
+        "kurztext": "FA, Weichenfüße vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0080",
+        "kurztext": "FA, Weichenfüße vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0090",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.01.0090. FA, Überhöhungsmodule auf-/abbauen MLV-SLE_02010090",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0090.\nFA, Überhöhungsmodule auf-/abbauen MLV-SLE_02010090\nÜberhöhungsmodule für Feste Absperrung auf- und abbauen,\nzur Sicherstellung der Wirksamen Höhe von mindestens 90cm\nüber der angrenzenden Standfläche,\n(Abrechnung: Länge der FA mit Überhöhungsmodul (m)).\n1,000 m\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.01.0090",
+        "kurztext": "FA, Überhöhungsmodule auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0090",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.01.0090. FA, Überhöhungsmodule auf-/abbauen MLV-SLE_02010090",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.01.0100",
+      "section": "02.01. Feste Absperrung (FA)",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.01.0100. FA, Überhöhungsmodule vorhalten u. betreiben MLV-SLE_02010100",
+      "menge": 1.0,
+      "einheit": "md",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.01.0100.\nFA, Überhöhungsmodule vorhalten u. betreiben MLV-SLE_02010100\n Überhöhungsmodule für Feste Absperrung vorhalten und\nbetreiben, zur Sicherstellung der Wirksamen Höhe,\n(Abrechnung: Länge der FA mit Überhöhungsmodul (m) x\nAnzahl Tage (d) = (md)).\n1,000 md\n.........................\n.........................\nFeste Absperrung (FA)\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.01.0100",
+        "kurztext": "FA, Überhöhungsmodule vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.01.0100",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.01.0100. FA, Überhöhungsmodule vorhalten u. betreiben MLV-SLE_02010100",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.01. Feste Absperrung (FA)",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0010",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0010. ATWS, b. 30m, auf-/abbauen MLV-SLE_02020010",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0010.\nATWS, b. 30m, auf-/abbauen MLV-SLE_02020010\nAutomatisches Warnsystem (ATWS) auf- und abbauen,\nfür eine zu sichernde Länge bis 30m,\nAnzahl der wandernden Großbaumaschine(n)\nohne Maschinenwarnung ' ' Stück\nmit Spitzenstörlärm: ' ' dB(A),\nAbzudeckende Lärmintensität:\nGrundstörschall ' ' dB(A),\nAnzahl einzelner, gleichzeitiger Lärmspitzen der\nBaustelle: ' ' Stück,\nLärmintensität einzelner Lärmspitzen der Baustelle:\n' ' dB(A).\n(Abrechnung: Anzahl der Anlagen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0010",
+        "kurztext": "ATWS, b. 30m, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0010. ATWS, b. 30m, auf-/abbauen MLV-SLE_02020010",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0020",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0020. ATWS, b. 30m, vorhalten MLV-SLE_02020020",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0020.\nATWS, b. 30m, vorhalten MLV-SLE_02020020\nAutomatisches Warnsystem (ATWS)\nfür eine zu sichernde Länge bis 30m vorhalten,\nATWS der Pos. ' ',\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0020",
+        "kurztext": "ATWS, b. 30m, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0020",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0020. ATWS, b. 30m, vorhalten MLV-SLE_02020020",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0030",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0030. ATWS, ü. 30 b. 60m, auf-/abbauen MLV-SLE_02020030",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0030.\nATWS, ü. 30 b. 60m, auf-/abbauen MLV-SLE_02020030\nAutomatisches Warnsystem (ATWS) auf- und abbauen,\nfür eine zu sichernde Länge über 30 bis 60m,\nAnzahl der wandernden Großbaumaschine(n)\nohne Maschinenwarnung ' ' Stück\nmit Spitzenstörlärm: ' ' dB(A),\nAbzudeckende Lärmintensität:\nGrundstörschall ' ' dB(A),\nAnzahl einzelner, gleichzeitiger Lärmspitzen der\nBaustelle: ' ' Stück,\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\nLärmintensität einzelner Lärmspitzen der Baustelle:\n' ' dB(A).\n(Abrechnung: Anzahl der Anlagen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0030",
+        "kurztext": "ATWS, ü. 30 b. 60m, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0030",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0030. ATWS, ü. 30 b. 60m, auf-/abbauen MLV-SLE_02020030",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0040",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0040. ATWS, ü. 30 b. 60m, vorhalten MLV-SLE_02020040",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0040.\nATWS, ü. 30 b. 60m, vorhalten MLV-SLE_02020040\nAutomatisches Warnsystem (ATWS)\nfür eine zu sichernde Länge über 30 bis 60m vorhalten,\nATWS der Pos. ' ',\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0040",
+        "kurztext": "ATWS, ü. 30 b. 60m, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0040",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0040. ATWS, ü. 30 b. 60m, vorhalten MLV-SLE_02020040",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0050",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0050. ATWS, ü. 60 b.150m, auf-/abbauen MLV-SLE_02020050",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0050.\nATWS, ü. 60 b.150m, auf-/abbauen MLV-SLE_02020050\nAutomatisches Warnsystem (ATWS) auf- und abbauen,\nfür eine zu sichernde Länge über 60 bis 150m,\nAnzahl der wandernden Großbaumaschine(n)\nohne Maschinenwarnung ' ' Stück\nmit Spitzenstörlärm: ' ' dB(A),\nAbzudeckende Lärmintensität:\nGrundstörschall ' ' dB(A),\nAnzahl einzelner, gleichzeitiger Lärmspitzen der\nBaustelle: ' ' Stück,\nLärmintensität einzelner Lärmspitzen der Baustelle:\n' ' dB(A).\n(Abrechnung: Anzahl der Anlagen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0050",
+        "kurztext": "ATWS, ü. 60 b.150m, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0050",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0050. ATWS, ü. 60 b.150m, auf-/abbauen MLV-SLE_02020050",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0060",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0060. ATWS, ü. 60 b.150m, vorhalten MLV-SLE_02020060",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0060.\nATWS, ü. 60 b.150m, vorhalten MLV-SLE_02020060\nAutomatisches Warnsystem (ATWS)\nfür eine zu sichernde Länge über 60 bis 150m vorhalten,\nATWS der Pos. ' ',\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0060",
+        "kurztext": "ATWS, ü. 60 b.150m, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0060",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0060. ATWS, ü. 60 b.150m, vorhalten MLV-SLE_02020060",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0070",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0070. ATWS, ü.150 b. 250m, auf-/abbauen MLV-SLE_02020070",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0070.\nATWS, ü.150 b. 250m, auf-/abbauen MLV-SLE_02020070\nAutomatisches Warnsystem (ATWS) auf- und abbauen,\nfür eine zu sichernde Länge über 150 bis 250m,\nAnzahl der wandernden Großbaumaschine(n)\nohne Maschinenwarnung ' ' Stück\nmit Spitzenstörlärm: ' ' dB(A),\nAbzudeckende Lärmintensität:\nGrundstörschall ' ' dB(A),\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\nAnzahl einzelner, gleichzeitiger Lärmspitzen der\nBaustelle: ' ' Stück,\nLärmintensität einzelner Lärmspitzen der Baustelle:\n' ' dB(A).\n(Abrechnung: Anzahl der Anlagen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0070",
+        "kurztext": "ATWS, ü.150 b. 250m, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0070",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0070. ATWS, ü.150 b. 250m, auf-/abbauen MLV-SLE_02020070",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0080",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0080. ATWS, ü. 150 b. 250m, vorhalten MLV-SLE_02020080",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0080.\nATWS, ü. 150 b. 250m, vorhalten MLV-SLE_02020080\nAutomatisches Warnsystem (ATWS)\nfür eine zu sichernde Länge über 150 bis 250m vorhalten,\nATWS der Pos. ' ',\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0080",
+        "kurztext": "ATWS, ü. 150 b. 250m, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0080",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0080. ATWS, ü. 150 b. 250m, vorhalten MLV-SLE_02020080",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0090",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0090. ATWS, ü.250 b. 400m, auf-/abbauen MLV-SLE_02020090",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0090.\nATWS, ü.250 b. 400m, auf-/abbauen MLV-SLE_02020090\nAutomatisches Warnsystem (ATWS) auf- und abbauen,\nfür eine zu sichernde Länge über 250 bis 400m,\nAnzahl der wandernden Großbaumaschine(n)\nohne Maschinenwarnung ' ' Stück\nmit Spitzenstörlärm: ' ' dB(A),\nAbzudeckende Lärmintensität:\nGrundstörschall ' ' dB(A),\nAnzahl einzelner, gleichzeitiger Lärmspitzen der\nBaustelle: ' ' Stück,\nLärmintensität einzelner Lärmspitzen der Baustelle:\n' ' dB(A).\n(Abrechnung: Anzahl der Anlagen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0090",
+        "kurztext": "ATWS, ü.250 b. 400m, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0090",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0090. ATWS, ü.250 b. 400m, auf-/abbauen MLV-SLE_02020090",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0100",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0100. ATWS, ü. 250 b. 400m, vorhalten MLV-SLE_02020100",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0100.\nATWS, ü. 250 b. 400m, vorhalten MLV-SLE_02020100\nAutomatisches Warnsystem (ATWS)\nfür eine zu sichernde Länge über 250 bis 400m vorhalten,\nATWS der Pos. ' ',\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0100",
+        "kurztext": "ATWS, ü. 250 b. 400m, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0100",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0100. ATWS, ü. 250 b. 400m, vorhalten MLV-SLE_02020100",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0110",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0110. ATWS, betreiben in Staffellängen MLV-SLE_02020110",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0110.\nATWS, betreiben in Staffellängen MLV-SLE_02020110\nAutomatisches Warnsystem (ATWS) betreiben,\n ATWS\nder Position' '\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\neinschließlich Energieversorgung und notwendiger Entstörung.\n( NICHT ENTHALTEN : ATWS-Bediener und/oder ATWS-\nHandeinschaltung bedienen).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0110",
+        "kurztext": "ATWS, betreiben in Staffellängen",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0110",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0110. ATWS, betreiben in Staffellängen MLV-SLE_02020110",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0120",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0120. ATWS, umsetzen, zu sichernde Länge ü. 150 MLV-SLE_02020120",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0120.\nATWS, umsetzen, zu sichernde Länge ü. 150  MLV-SLE_02020120\nAutomatisches Warnsystem (ATWS)\nfür eine zu sichernde Länge über 150m umsetzen,\nATWS der Pos. ' ' umsetzen\nvon' '\nnach' ',\nBaustellenlängstransport bis ' ' m,\n(Abrechnung: Anzahl der Umsetzungen (Stück)).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0120",
+        "kurztext": "ATWS, umsetzen, zu sichernde Länge ü. 150",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0120",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0120. ATWS, umsetzen, zu sichernde Länge ü. 150 MLV-SLE_02020120",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0130",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0130. Einsatz ATWS Bediener (betreiben) MLV-SLE_02020130",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0130.\nEinsatz ATWS Bediener (betreiben) MLV-SLE_02020130\n Stundenverrechnungssatz für Automatisches\nWarnsystem (ATWS) betreiben,\nATWS-Bediener\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0130",
+        "kurztext": "Einsatz ATWS Bediener (betreiben)",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0130",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0130. Einsatz ATWS Bediener (betreiben) MLV-SLE_02020130",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0140",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0140. Zulage ATWS Bediener, Nebenkosten MLV-SLE_02020140",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0140.\nZulage ATWS Bediener, Nebenkosten MLV-SLE_02020140\nVerrechnungssatz als Zulage für Nebenkosten,\nATWS-Bediener,\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0140",
+        "kurztext": "Zulage ATWS Bediener, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0140",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0140. Zulage ATWS Bediener, Nebenkosten MLV-SLE_02020140",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0150",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0150. Zulage ATWS Bediener, Nachtarbeit MLV-SLE_02020150",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0150.\nZulage ATWS Bediener, Nachtarbeit MLV-SLE_02020150\nVerrechnungssatz als Zulage bei Nachtarbeit,\nATWS-Bediener.\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0150",
+        "kurztext": "Zulage ATWS Bediener, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0150",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0150. Zulage ATWS Bediener, Nachtarbeit MLV-SLE_02020150",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0160",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0160. Zulage ATWS Bediener, Sonntag MLV-SLE_02020160",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0160.\nZulage ATWS Bediener, Sonntag MLV-SLE_02020160\nVerrechnungssatz als Zulage bei Arbeiten an Sonntagen,\nATWS-Bediener.\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.02.0160",
+        "kurztext": "Zulage ATWS Bediener, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0160",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0160. Zulage ATWS Bediener, Sonntag MLV-SLE_02020160",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0170",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0170. Zulage ATWS Bediener, gesetzlicher Feiertag MLV-SLE_02020170",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0170.\nZulage ATWS Bediener, gesetzlicher Feiertag MLV-SLE_02020170\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen,\nATWS-Bediener.\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0170",
+        "kurztext": "Zulage ATWS Bediener, gesetzlicher Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0170",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0170. Zulage ATWS Bediener, gesetzlicher Feiertag MLV-SLE_02020170",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0180",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0180. ATWS, Handschaltung einsetzen, vorhalten MLV-SLE_02020180",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0180.\nATWS, Handschaltung einsetzen, vorhalten MLV-SLE_02020180\nNotwendige Handschalter zur Ein- bzw. Ausschaltung,\ngemäß ATWS-Plan, ein- und ausbauen, vorhalten,\nIn dem Einheitspreis sind enthalten:\nAn- und Abtransport, technische Funktionsabnahme,\nEnergieversorgung.\n( NICHT ENTHALTEN : ATWS-Handeinschaltung bedienen.\nAbrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0180",
+        "kurztext": "ATWS, Handschaltung einsetzen, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0180",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0180. ATWS, Handschaltung einsetzen, vorhalten MLV-SLE_02020180",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0190",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0190. Einsatz ATWS-Handeinschaltung bedienen",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0190.\nEinsatz ATWS-Handeinschaltung bedienen MLV-SLE_02020190\nStundenverrechnungssatz für ATWS-Handeinschaltung\nbedienen,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0190",
+        "kurztext": "Einsatz ATWS-Handeinschaltung bedienen",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0190",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0190. Einsatz ATWS-Handeinschaltung bedienen",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0200",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0200. Zulage ATWS-Handeinschaltung bedienen, Nebenkosten",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0200.\nZulage ATWS-Handeinschaltung bedienen, Nebenkosten MLV-SLE_02020200\nVerrechnungssatz als Zulage für Nebenkosten,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0200",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0200",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0200. Zulage ATWS-Handeinschaltung bedienen, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0210",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0210. Zulage ATWS-Handeinschaltung bedienen, Nachtarbeit",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0210.\nZulage ATWS-Handeinschaltung bedienen, Nachtarbeit MLV-SLE_02020210\nVerrechnungssatz als Zulage bei Nachtarbeit,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.02.0210",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0210",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0210. Zulage ATWS-Handeinschaltung bedienen, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0220",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0220. Zulage ATWS-Handeinschaltung bedienen, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0220.\nZulage ATWS-Handeinschaltung bedienen, Sonntag MLV-SLE_02020220\nVerrechnungssatz als Zulage bei Arbeiten an Sonntagen,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0220",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0220",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0220. Zulage ATWS-Handeinschaltung bedienen, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0230",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0230. Zulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0230.\nZulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag MLV-SLE_02020230\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0230",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0230",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0230. Zulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0240",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0240. ATWS, techn. Detektion ein- u. ausbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0240.\nATWS, techn. Detektion ein- u. ausbauen MLV-SLE_02020240\nATWS, Notwendige technische Detektion ein- und ausbauen,\nzur Ein- oder Ausschaltung gemäß ATWS-Plan,\nIn dem Einheitspreis sind enthalten:\nAn- und Abtransport, technische Funktionsabnahme für\njeweils eine Ein- oder Ausschaltung.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.02.0240",
+        "kurztext": "ATWS, techn. Detektion ein- u. ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0240",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0240. ATWS, techn. Detektion ein- u. ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.02.0250",
+      "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0250. ATWS, techn. Detektion vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.02.0250.\nATWS, techn. Detektion vorhalten MLV-SLE_02020250\nATWS, Technische Detektion vorhalten,\n(Abrechnung:\n1,000 d\n.........................\n.........................\nAutomatisches Warnsystem (ATWS)..\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.02.0250",
+        "kurztext": "ATWS, techn. Detektion vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.02.0250",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.02.0250. ATWS, techn. Detektion vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.02. Automatisches Warnsystem (ATWS), Längenstaffelung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0010",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0010. ATWS auf- u. abbauen, Länge nach AG Vorgabe",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0010.\nATWS auf- u. abbauen, Länge nach AG Vorgabe MLV-SLE_02030010\nAutomatisches Warnsystem (ATWS) auf- und abbauen,,\ndazu erforderlich:\n für die zu sichernde Länge entsprechende Anzahl von\nAnlagen, An- und Abtransport,\nAnzahl der wandernden Großbaumaschine(n)\nohne Maschinenwarnung ' ' Stück\nmit Spitzenstörlärm: ' ' dB(A),\nAbzudeckende Lärmintensität:\nGrundstörschall ' ' dB(A),\nAnzahl einzelner, gleichzeitiger Lärmspitzen der\nBaustelle: ' ' Stück,\nLärmintensität einzelner Lärmspitzen der Baustelle:\n' ' dB(A).\n(Abrechnung: in Summe Aufbaulänge ATWS (m)).\n1,000 m\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0010",
+        "kurztext": "ATWS auf- u. abbauen, Länge nach AG Vorgabe",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0010. ATWS auf- u. abbauen, Länge nach AG Vorgabe",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0020",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0020. ATWS betreiben",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0020.\nATWS betreiben MLV-SLE_02030020\nAutomatisches Warnsystem (ATWS) betreiben,\nATWS der Pos. ' ',\neinschließlich Energieversorgung, ggf.\n einschließlich Warnbereichsumschaltung bei Einsatz\nMaschinenwarnung.\n( NICHT ENTHALTEN : ATWS-Bediener und/oder ATWS-\nHandeinschaltung bedienen.\nAbrechnung: je Stunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0020",
+        "kurztext": "ATWS betreiben",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0020",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0020. ATWS betreiben",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0030",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0030. ATWS umsetzen",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0030.\nATWS umsetzen MLV-SLE_02030030\nAutomatisches Warnsystem (ATWS) umsetzen,\nATWS der Pos. ' '\numsetzen von' '\nnach' ',\n(Abrechnung: Länge der umzusetzenden Anlage(n-Teile) (m)).\n1,000 m\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.03.0030",
+        "kurztext": "ATWS umsetzen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0030",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0030. ATWS umsetzen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0040",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0040. ATWS vorhalten",
+      "menge": 1.0,
+      "einheit": "md",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0040.\nATWS vorhalten MLV-SLE_02030040\nAutomatisches Warnsystem (ATWS) vorhalten,\nATWS der Pos. ' ',\n(Abrechnung:\nLänge der ATWS (m) x Anzahl Tage (d) = (md)).\n1,000 md\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0040",
+        "kurztext": "ATWS vorhalten",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0040",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0040. ATWS vorhalten",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0050",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0050. Einsatz ATWS Bediener (betreiben)",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0050.\nEinsatz ATWS Bediener (betreiben) MLV-SLE_02030050\n Stundenverrechnungssatz für Automatisches\nWarnsystem (ATWS) betreiben,\nATWS-Bediener\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0050",
+        "kurztext": "Einsatz ATWS Bediener (betreiben)",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0050",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0050. Einsatz ATWS Bediener (betreiben)",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0060",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0060. Zulage ATWS Bediener, Nebenkosten",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0060.\nZulage ATWS Bediener, Nebenkosten MLV-SLE_02030060\nVerrechnungssatz als Zulage für Nebenkosten,\nATWS-Bediener,\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0060",
+        "kurztext": "Zulage ATWS Bediener, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0060",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0060. Zulage ATWS Bediener, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0070",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0070. Zulage ATWS Bediener, Nachtarbeit",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0070.\nZulage ATWS Bediener, Nachtarbeit MLV-SLE_02030070\nVerrechnungssatz als Zulage bei Nachtarbeit,\nATWS-Bediener.\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0070",
+        "kurztext": "Zulage ATWS Bediener, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0070",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0070. Zulage ATWS Bediener, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0080",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0080. Zulage ATWS Bediener, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0080.\nZulage ATWS Bediener, Sonntag MLV-SLE_02030080\nVerrechnungssatz als Zulage bei Arbeiten an Sonntagen,\nATWS-Bediener.\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0080",
+        "kurztext": "Zulage ATWS Bediener, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0080",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0080. Zulage ATWS Bediener, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0090",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0090. Zulage ATWS Bediener, gesetzlicher Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0090.\nZulage ATWS Bediener, gesetzlicher Feiertag MLV-SLE_02030090\n Verrechnungssatz als Zulage bei Arbeiten an\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\ngesetzlichen Feiertagen,\nATWS-Bediener.\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0090",
+        "kurztext": "Zulage ATWS Bediener, gesetzlicher Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0090",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0090. Zulage ATWS Bediener, gesetzlicher Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0100",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0100. ATWS, Handschaltung einsetzen, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0100.\nATWS, Handschaltung einsetzen, vorhalten MLV-SLE_02030100\nNotwendige Handschalter zur Ein- bzw. Ausschaltung,\ngemäß ATWS-Plan, ein- und ausbauen, vorhalten,\nIn dem Einheitspreis sind enthalten:\nAn- und Abtransport, technische Funktionsabnahme,\nEnergieversorgung.\n( NICHT ENTHALTEN : ATWS-Handeinschaltung bedienen.\nAbrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0100",
+        "kurztext": "ATWS, Handschaltung einsetzen, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0100",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0100. ATWS, Handschaltung einsetzen, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0110",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0110. Einsatz ATWS-Handeinschaltung bedienen",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0110.\nEinsatz ATWS-Handeinschaltung bedienen MLV-SLE_02030110\nStundenverrechnungssatz für ATWS-Handeinschaltung\nbedienen,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0110",
+        "kurztext": "Einsatz ATWS-Handeinschaltung bedienen",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0110",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0110. Einsatz ATWS-Handeinschaltung bedienen",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0120",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0120. Zulage ATWS-Handeinschaltung bedienen, Nebenkosten",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0120.\nZulage ATWS-Handeinschaltung bedienen, Nebenkosten MLV-SLE_02030120\nVerrechnungssatz als Zulage für Nebenkosten,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0120",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0120",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0120. Zulage ATWS-Handeinschaltung bedienen, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0130",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0130. Zulage ATWS-Handeinschaltung bedienen, Nachtarbeit",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0130.\nZulage ATWS-Handeinschaltung bedienen, Nachtarbeit MLV-SLE_02030130\nVerrechnungssatz als Zulage bei Nachtarbeit,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.03.0130",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0130",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0130. Zulage ATWS-Handeinschaltung bedienen, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0140",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0140. Zulage ATWS-Handeinschaltung bedienen, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0140.\nZulage ATWS-Handeinschaltung bedienen, Sonntag MLV-SLE_02030140\nVerrechnungssatz als Zulage bei Arbeiten an Sonntagen,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0140",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0140",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0140. Zulage ATWS-Handeinschaltung bedienen, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0150",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0150. Zulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0150.\nZulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag MLV-SLE_02030150\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen,\nATWS-Handeinschaltung bedienen,\n(Abrechnung: je Arbeitsstunde (h)).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0150",
+        "kurztext": "Zulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0150",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0150. Zulage ATWS-Handeinschaltung bedienen, gesetzl. Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0160",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0160. ATWS, techn. Detektion ein- u. ausbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0160.\nATWS, techn. Detektion ein- u. ausbauen MLV-SLE_02030160\nATWS, Notwendige technische Detektion ein- und ausbauen,\nzur Ein- oder Ausschaltung gemäß ATWS-Plan,\nIn dem Einheitspreis sind enthalten:\nAn- und Abtransport, technische Funktionsabnahme für\njeweils eine Ein- oder Ausschaltung.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.03.0160",
+        "kurztext": "ATWS, techn. Detektion ein- u. ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0160",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0160. ATWS, techn. Detektion ein- u. ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.03.0170",
+      "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0170. ATWS, techn. Detektion vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.03.0170.\nATWS, techn. Detektion vorhalten MLV-SLE_02030170\nATWS, Technische Detektion vorhalten,\n(Abrechnung:\n1,000 d\n.........................\n.........................\nAutomatisches Warnsystem (ATWS)..\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.03.0170",
+        "kurztext": "ATWS, techn. Detektion vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.03.0170",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.03.0170. ATWS, techn. Detektion vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.03. Automatisches Warnsystem (ATWS), freie Länge",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.04.0010",
+      "section": "02.04. Automatisches Warnsystem mit Maschinenwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.04.0010. Maschinenwarnung für ATWS auf-/anbauen, installieren",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.04.0010.\nMaschinenwarnung für ATWS auf-/anbauen, installieren MLV-SLE_02040010\nMaschinenwarnung für Automatisches Warnsystem (ATWS)\naufbauen, anbauen, installieren und abbauen,\n für die Ansteuerung fest installierter maschineneigener\nWarnsysteme einschließlich Warnbereichsumschaltung,\ndazu erforderlich:\nfür die zu sichernde(n) Großmaschine(n) Anzahl von\nAnlagen, einschl. Funksender/-empfänger,\nERRI-Schnittstelle (inkl. Prüfbox einschl. Zubehör),\n Funkkomponente zur manuellen Auslösung der\nMaschinenwarnung, erforderlicher Energiebevorratung\nsowie An- und Abtransport,\nAnzahl der wandernden Großbaumaschine(n) mit\nMaschinenwarnung ' ' Stück,\n(Abrechnung: Anzahl (Stück) der ERRI-Schnittstellen).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.04.0010",
+        "kurztext": "Maschinenwarnung für ATWS auf-/anbauen, installieren",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.04. Automatisches Warnsystem mit Maschinenwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.04.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.04.0010. Maschinenwarnung für ATWS auf-/anbauen, installieren",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.04. Automatisches Warnsystem mit Maschinenwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.04.0020",
+      "section": "02.04. Automatisches Warnsystem mit Maschinenwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.04.0020. Maschinenwarnung für ATWS vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.04.0020.\nMaschinenwarnung für ATWS vorhalten MLV-SLE_02040020\nMaschinenwarnung für ATWS vorhalten,\nfür die zu sichernde(n) Großmaschine(n) Anzahl von\nAnlagen,\n(Abrechnung:\n1,000 d\n.........................\n.........................\nAutomatisches Warnsystem mit ..\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.04.0020",
+        "kurztext": "Maschinenwarnung für ATWS vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.04. Automatisches Warnsystem mit Maschinenwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.04.0020",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.04.0020. Maschinenwarnung für ATWS vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "02.04. Automatisches Warnsystem mit Maschinenwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.05.0010",
+      "section": "02.05. Ankündigungsanlage AKA L90",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.05.0010. Ankündigungsanlage transportieren, AKA L90",
+      "menge": 1.0,
+      "einheit": "km",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.05.0010.\nAnkündigungsanlage transportieren, AKA L90 MLV-SLE_02050010\nAn-/Abtransport der Ankündigungsanlage AKA L90 vom\nStandort DB Netz ' '  zur Einsatzstelle.\n1,000 km\n.........................\n.........................",
+      "baseline": {
+        "position": "02.05.0010",
+        "kurztext": "Ankündigungsanlage transportieren, AKA L90",
+        "menge": 1.0,
+        "einheit": "km",
+        "section": "02.05. Ankündigungsanlage AKA L90",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.05.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.05.0010. Ankündigungsanlage transportieren, AKA L90",
+        "menge": 1.0,
+        "einheit": "km",
+        "section": "02.05. Ankündigungsanlage AKA L90",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.05.0020",
+      "section": "02.05. Ankündigungsanlage AKA L90",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.05.0020. Ankündigungsanlage auf- u. abbauen, AKA L90",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.05.0020.\nAnkündigungsanlage auf- u. abbauen, AKA L90 MLV-SLE_02050020\nAnkündigungsanlage AKA L90 aufbauen und abbauen.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "02.05.0020",
+        "kurztext": "Ankündigungsanlage auf- u. abbauen, AKA L90",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.05. Ankündigungsanlage AKA L90",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.05.0020",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.05.0020. Ankündigungsanlage auf- u. abbauen, AKA L90",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.05. Ankündigungsanlage AKA L90",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.05.0030",
+      "section": "02.05. Ankündigungsanlage AKA L90",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.05.0030. Ankündigungsanlage bedienen, AKA L90",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.05.0030.\nAnkündigungsanlage bedienen, AKA L90 MLV-SLE_02050030\nAnkündigungsanlage AKA L90 bedienen.\n1,000 h\n.........................\n.........................\nAnkündigungsanlage AKA L90\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "02.05.0030",
+        "kurztext": "Ankündigungsanlage bedienen, AKA L90",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.05. Ankündigungsanlage AKA L90",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.05.0030",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.05.0030. Ankündigungsanlage bedienen, AKA L90",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "02.05. Ankündigungsanlage AKA L90",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "02.06.0010",
+      "section": "02.06. ATWS Planprüfung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 02.06.0010. ATWS Planprüfung durchführen, gesonderte Anordnung",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 02.06.0010.\nATWS Planprüfung durchführen, gesonderte Anordnung MLV-SLE_02060010\nPrüfung der ATWS-Planung auf gesonderte schriftliche\n Anordnung der für den Bahnbetrieb zuständige Stelle\n(BzS) durchführen,\nATWS der Pos.' ',\n(Abrechnung: Anzahl (Stück) Planprüfungen).\n1,000 St\n.........................\n.........................\nATWS Planprüfung\n.........................\ntechnische Sicherung\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\n03.\nBauaffine Dienstleistungen",
+      "baseline": {
+        "position": "02.06.0010",
+        "kurztext": "ATWS Planprüfung durchführen, gesonderte Anordnung",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.06. ATWS Planprüfung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "02.06.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 02.06.0010. ATWS Planprüfung durchführen, gesonderte Anordnung",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "02.06. ATWS Planprüfung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0010",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0010. Schutzhaltsignal (Sh2), auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0010.\nSchutzhaltsignal (Sh2), auf-/abbauen MLV-SLE_03010010\nSchutzhaltsignal (Sh 2) als Tages- oder Nachtzeichen,\nauf- und abbauen, im Zusammenhang mit der\ndazugehörenden Sicherungsmaßnahme/bauaffienen\nDienstleistung,\nals Tages- oder Nachtzeichen, einschließlich An- und\nAbtransport.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0010",
+        "kurztext": "Schutzhaltsignal (Sh2), auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0010. Schutzhaltsignal (Sh2), auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0020",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0020. Schutzhaltsignal (Sh 2), vorhalten und betreiben",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0020.\nSchutzhaltsignal (Sh 2), vorhalten und betreiben MLV-SLE_03010020\nSchutzhaltsignal (Sh 2) vorhalten und betreiben, als\nTages- oder Nachtzeichen, einschließlich\nBetriebsstoffe/Energieversorgung,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0020",
+        "kurztext": "Schutzhaltsignal (Sh 2), vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0020",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0020. Schutzhaltsignal (Sh 2), vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0030",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0030. Schutzhaltsignal (Sh 2), umsetzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0030.\nSchutzhaltsignal (Sh 2), umsetzen MLV-SLE_03010030\nSchutzhaltsignal (Sh 2) umsetzen, im Zusammenhang mit\nder Sicherungsmaßnahme,\nBaustellentransport bis ' ' m.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0030",
+        "kurztext": "Schutzhaltsignal (Sh 2), umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0030",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0030. Schutzhaltsignal (Sh 2), umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0040",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0040. Schutzhaltsignal (Sh 2), außer/in Betrieb setzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0040.\nSchutzhaltsignal (Sh 2), außer/in Betrieb setzen MLV-SLE_03010040\nSchutzhaltsignal (Sh 2) als Tages- oder Nachtzeichen,\nbei nicht ständiger örtlicher Anwesenheit,\naußer/wieder in Betrieb setzen/nehmen.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0040",
+        "kurztext": "Schutzhaltsignal (Sh 2), außer/in Betrieb setzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0040",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0040. Schutzhaltsignal (Sh 2), außer/in Betrieb setzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0050",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0050. Langsamfahrsignale (Satz) auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0050.\nLangsamfahrsignale (Satz) auf-/abbauen MLV-SLE_03010050\nEinen Satz Langsamfahrsignale bestehend aus :\nLf 1 (ggf. mit Richtungspfeil/Zuordnungstafel),\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\nLf 2 (ggf. mit Richtungspfeil/Zuordnungstafel)\nund Lf 3, rückstrahlend, als Tages- oder Nachtzeichen,\nauf- und abbauen, einschließlich An- und Abtransport.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0050",
+        "kurztext": "Langsamfahrsignale (Satz) auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0050",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0050. Langsamfahrsignale (Satz) auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0060",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0060. Langsamfahrsignale (Satz), vorhalten und betreiben",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0060.\nLangsamfahrsignale (Satz), vorhalten und betreiben MLV-SLE_03010060\nEinen Satz Langsamfahrsignale bestehend aus :\nLf 1 (ggf. mit Richtungspfeil/Zuordnungstafel),\nLf 2 (ggf. mit Richtungspfeil/Zuordnungstafel)\nund Lf 3, rückstrahlend, als Tages- oder Nachtzeichen,\nvorhalten und betreiben,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0060",
+        "kurztext": "Langsamfahrsignale (Satz), vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0060",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0060. Langsamfahrsignale (Satz), vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0070",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0070. Langsamfahrsignale (Satz), umsetzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0070.\nLangsamfahrsignale (Satz), umsetzen MLV-SLE_03010070\nEinen Satz Langsamfahrsignale umsetzen,\nbestehend aus :\nLf 1 (ggf. mit Richtungspfeil/Zuordnungstafel),\nLf 2 (ggf. mit Richtungspfeil/Zuordnungstafel)\nund Lf 3, rückstrahlend, als Tages- oder Nachtzeichen,\nBaustellentransport bis ' ' m.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0070",
+        "kurztext": "Langsamfahrsignale (Satz), umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0070",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0070. Langsamfahrsignale (Satz), umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0080",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0080. Signal Lf 1, ungültig machen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0080.\nSignal Lf 1, ungültig machen MLV-SLE_03010080\nSignal Lf 1, auch als Wiederholungssignal,\n(ggf. mit Richtungspfeil/Zuordnungstafel),\nnach Ril 301 ungültig machen.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0080",
+        "kurztext": "Signal Lf 1, ungültig machen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0080",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0080. Signal Lf 1, ungültig machen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0090",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0090. Zusätzliches Signal Lf 1, auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0090.\nZusätzliches Signal Lf 1, auf-/abbauen MLV-SLE_03010090\nZusätzliches Signal Lf 1, auch als Wiederholungssignal,\n(ggf. mit Richtungspfeil/Zuordnungstafel),\nrückstrahlend, als Tages- oder Nachtzeichen, auf- und\nabbauen, einschließlich An- und Abtransport.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0090",
+        "kurztext": "Zusätzliches Signal Lf 1, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0090",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0090. Zusätzliches Signal Lf 1, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0100",
+      "section": "03.01. Signalisierung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0100. Zusätzliches Signal Lf 1, vorhalten u. betreiben",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0100.\nZusätzliches Signal Lf 1, vorhalten u. betreiben MLV-SLE_03010100\nZusätzliches Signal Lf 1, auch als Wiederholungssignal,\n(ggf. mit Richtungspfeil/Zuordnungstafel),\nrückstrahlend, als Tages- oder Nachtzeichen, vorhalten\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\nund betreiben,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0100",
+        "kurztext": "Zusätzliches Signal Lf 1, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0100",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.01.0100. Zusätzliches Signal Lf 1, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0110",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Zusätzliches Signal Lf 1, umsetzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0110.\nZusätzliches Signal Lf 1, umsetzen MLV-SLE_03010110\nZusätzliches Signal Lf 1, auch als Wiederholungssignal,\n(ggf. mit Richtungspfeilen/Zuordnungstafel) umsetzen,\nBaustellentransport bis ' ' m.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0110",
+        "kurztext": "Zusätzliches Signal Lf 1, umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0110",
+        "kurztext": "Zusätzliches Signal Lf 1, umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0120",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Zusätzliches Signal Lf 2 oder Lf3, auf-/abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0120.\nZusätzliches Signal Lf 2 oder Lf3, auf-/abbauen MLV-SLE_03010120\nZusätzliches Signal Lf 2 (ggf. mit\nRichtungspfeil/Zuordnungstafel) oder Lf 3,\nrückstrahlend, als Tages- oder Nachtzeichen,\nauf- und abbauen, einschließlich An- und Abtransport.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0120",
+        "kurztext": "Zusätzliches Signal Lf 2 oder Lf3, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0120",
+        "kurztext": "Zusätzliches Signal Lf 2 oder Lf3, auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0130",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Zusätzliches Signal Lf 2 o. Lf 3, vorhalten u. betreiben",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0130.\nZusätzliches Signal Lf 2 o. Lf 3, vorhalten u. betreiben MLV-SLE_03010130\nZusätzliches Signal Lf 2 (ggf. mit\nRichtungspfeil/Zuordnungstafel)\noder Lf 3, rückstrahlend, als Tages- oder Nachtzeichen,\nvorhalten und betreiben,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0130",
+        "kurztext": "Zusätzliches Signal Lf 2 o. Lf 3, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0130",
+        "kurztext": "Zusätzliches Signal Lf 2 o. Lf 3, vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0140",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Zusätzliches Signal Lf 2 oder Lf 3, umsetzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0140.\nZusätzliches Signal Lf 2 oder Lf 3, umsetzen MLV-SLE_03010140\nZusätzliches Signal Lf 2 (ggf. mit\nRichtungspfeil/Zuordnungstafel)\noder Lf 3 umsetzen,\nBaustellentransport bis ' ' m.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0140",
+        "kurztext": "Zusätzliches Signal Lf 2 oder Lf 3, umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0140",
+        "kurztext": "Zusätzliches Signal Lf 2 oder Lf 3, umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0150",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Signal Lf 2 o. Lf 3, außer/in Betrieb setzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0150.\nSignal Lf 2 o. Lf 3, außer/in Betrieb setzen MLV-SLE_03010150\nSignal Lf 2 (ggf. mit Richtungspfeil/Zuordnungstafel)\noder Lf 3, nach Ril 301 bei vorzeitigem Ende der\nLangsamfahrstelle außer/wieder in Betrieb setzen/nehmen\n(bedecken/Bedeckung entfernen).\n1,000 St\n.........................\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "03.01.0150",
+        "kurztext": "Signal Lf 2 o. Lf 3, außer/in Betrieb setzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0150",
+        "kurztext": "Signal Lf 2 o. Lf 3, außer/in Betrieb setzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0160",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Gleismagnet ein- und ausbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0160.\nGleismagnet ein- und ausbauen MLV-SLE_03010160\nBaugleismagnet 500 Hz oder 1000 Hz, für vorübergehende\nLangsamfahrstelle entsprechend Ril 892.9107A02 einbauen\nund in Betrieb nehmen,\n bei Aufhebung der vorübergehenden Langsamfahrstelle\nausbauen und außer Betrieb nehmen.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0160",
+        "kurztext": "Gleismagnet ein- und ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0160",
+        "kurztext": "Gleismagnet ein- und ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0170",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Gleismagnet des AN, bereitstellen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0170.\nGleismagnet des AN, bereitstellen MLV-SLE_03010170\nBaugleismagnet des AN, 500 Hz oder 1000 Hz für\n vorübergehende Langsamfahrstelle der\nKennziffer 0,5 bis 7 (Ril 819.1310A01),\ngeprüft entsprechend Ril 892.9307A01 in Verbinung\nmit Ril 892.9107A02,\n am Einbauort bereitstellen und nach dem Ausbauen vom\nEinbauort entfernen.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0170",
+        "kurztext": "Gleismagnet des AN, bereitstellen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0170",
+        "kurztext": "Gleismagnet des AN, bereitstellen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0180",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Gleismagnet des AN, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0180.\nGleismagnet des AN, vorhalten MLV-SLE_03010180\nDurch den AN bereitgestellter Baugleismagnet 500 Hz\noder 1000 Hz für vorübergehende Langsamfahrstelle\nvorhalten,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0180",
+        "kurztext": "Gleismagnet des AN, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0180",
+        "kurztext": "Gleismagnet des AN, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0190",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Wärtervorsignal (Vr 0), auf- und abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0190.\nWärtervorsignal (Vr 0), auf- und abbauen MLV-SLE_03010190\nWärtervorsignal / Wärtervorsignalwiederholer (Vr 0)\ngem. RZ S 504.03.01 als nicht ortsfestes Tages-\n oder Nachtzeichen für die Ankündigung des\nSchutzhaltsignals (Sh 2), neben dem Gleis gem.\nRZ S504.5.1 auf- und abbauen,\neinschließlich An- und Abtransport.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0190",
+        "kurztext": "Wärtervorsignal (Vr 0), auf- und abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0190",
+        "kurztext": "Wärtervorsignal (Vr 0), auf- und abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0200",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Wärtervorsignal (Vr 0), vorhalten und betreiben",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0200.\nWärtervorsignal (Vr 0), vorhalten und betreiben MLV-SLE_03010200\nWärtervorsignal / Wärtervorsignalwiederholer (Vr 0)\nals nicht ortsfestes Tages- oder Nachtzeichen für\ndie Ankündigung des Schutzhaltsignals (Sh 2),\nvorhalten und betreiben,\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\neinschließlich Betriebsstoffe/Energieversorgung,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0200",
+        "kurztext": "Wärtervorsignal (Vr 0), vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0200",
+        "kurztext": "Wärtervorsignal (Vr 0), vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0210",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Wärtervorsignal (Vr 0), umsetzen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0210.\nWärtervorsignal (Vr 0), umsetzen MLV-SLE_03010210\nWärtervorsignal (Vr 0)/Wärtervorsignal-\nwiederholer (Vr 0) umsetzen,\nfür Ankündigung des Schutzhaltsignals (Sh 2),\nBaustellentransport bis ' ' m.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0210",
+        "kurztext": "Wärtervorsignal (Vr 0), umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0210",
+        "kurztext": "Wärtervorsignal (Vr 0), umsetzen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0220",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Signal El 6, auf- und abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0220.\nSignal El 6, auf- und abbauen MLV-SLE_03010220\nSignal EL 6 \"Halt für Fahrzeuge mit gehobenem\nStromabnehmer\", rückstrahlend, neben dem Gleis\naußerhalb des Bereiches von Fahrleitungen auf- und\nabbauen, einschließlich An- und Abtransport.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.01.0220",
+        "kurztext": "Signal El 6, auf- und abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0220",
+        "kurztext": "Signal El 6, auf- und abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.01.0230",
+      "section": "03.01. Signalisierung",
+      "kurztext": "Signal El 6, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.01.0230.\nSignal El 6, vorhalten MLV-SLE_03010230\nSignal EL 6 \"Halt für Fahrzeuge mit gehobenem\nStromabnehmer\", reflektierend, vorhalten,\n(Abrechnung:\n1,000 d\n.........................\n.........................\nSignalisierung\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "03.01.0230",
+        "kurztext": "Signal El 6, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.01.0230",
+        "kurztext": "Signal El 6, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.01. Signalisierung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.02.0010",
+      "section": "03.02. Bahnerdungsberechtigter",
+      "kurztext": "Zulage Bahnerdungsberechtigter",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.02.0010.\nZulage Bahnerdungsberechtigter MLV-SLE_03020010\n Zulage zum Stundenverrechnungssatz des durch den AN\n eingesetzten Mitarbeiters für die Tätigkeit als\nBahnerdungsberechtigter,\n(Abrechnung:\nAnzahl Mitarbeiter X Anzahl Schichten, Schichten bis 10\nStunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "03.02.0010",
+        "kurztext": "Zulage Bahnerdungsberechtigter",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.02.0010",
+        "kurztext": "Zulage Bahnerdungsberechtigter",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.02.0020",
+      "section": "03.02. Bahnerdungsberechtigter",
+      "kurztext": "Erdungsvorrichtung",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.02.0020.\nErdungsvorrichtung MLV-SLE_03020020\n Erdungsvorrichtung bestehend aus zwei Erdungsstangen\nzur profilfreien Erdung, inkl. Erdungsseile und\nSpannungsprüfer PHE gemäß VDE 0681 einsetzen,\n(Abrechnung:\nStück X Anzahl Tage = (d)).\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.02.0020",
+        "kurztext": "Erdungsvorrichtung",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.02.0020",
+        "kurztext": "Erdungsvorrichtung",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.02.0030",
+      "section": "03.02. Bahnerdungsberechtigter",
+      "kurztext": "zusätzliche Erdungsseil einsetzen",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.02.0030.\nzusätzliche Erdungsseil einsetzen MLV-SLE_03020030\n Zusätzliche Erdungsseil zur profilfreien Erdung\neinsetzen,\n(Abrechnung:\nStück X Anzahl Tage = (d)).\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.02.0030",
+        "kurztext": "zusätzliche Erdungsseil einsetzen",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.02.0030",
+        "kurztext": "zusätzliche Erdungsseil einsetzen",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.02.0040",
+      "section": "03.02. Bahnerdungsberechtigter",
+      "kurztext": "Kurzschließvorrichtung",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.02.0040.\nKurzschließvorrichtung MLV-SLE_03020040\n Kurzschließvorrichtung bestehend aus zwei Kurzschließern für\ndie Bahnerdung der Stromschiene (S-Bahn Hamburg, Berlin),\neinsetzen,\n(Abrechnung:\nStück X Anzahl Tage =  (d)).\n1,000 d\n.........................\n.........................\nBahnerdungsberechtigter\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "03.02.0040",
+        "kurztext": "Kurzschließvorrichtung",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.02.0040",
+        "kurztext": "Kurzschließvorrichtung",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.02. Bahnerdungsberechtigter",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.03.0010",
+      "section": "03.03. Schaltantragsteller",
+      "kurztext": "Zulage Schaltantragsteller",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.03.0010.\nZulage Schaltantragsteller MLV-SLE_03030010\n Zulage zum Stundenverrechnungssatz des durch den AN\n eingesetzten Mitarbeiters für die Tätigkeit als\nSchaltantragsteller,\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................\nSchaltantragsteller\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "03.03.0010",
+        "kurztext": "Zulage Schaltantragsteller",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.03. Schaltantragsteller",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.03.0010",
+        "kurztext": "Zulage Schaltantragsteller",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.03. Schaltantragsteller",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.04.0010",
+      "section": "03.04. Bahnübergangsposten",
+      "kurztext": "Einsatz Bahnübergangsposten",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.04.0010.\nEinsatz Bahnübergangsposten MLV-SLE_03040010\nStundenverrechnungssatz je Arbeitsstunde,\nBahnübergangsposten (BÜP).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.04.0010",
+        "kurztext": "Einsatz Bahnübergangsposten",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.04.0010",
+        "kurztext": "Einsatz Bahnübergangsposten",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.04.0020",
+      "section": "03.04. Bahnübergangsposten",
+      "kurztext": "Zulage Bahnübergangsposten, Nebenkosten",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.04.0020.\nZulage Bahnübergangsposten, Nebenkosten MLV-SLE_03040020\nVerrechnungssatz als Zulage für Nebenkosten,\nBahnübergangsposten,\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "03.04.0020",
+        "kurztext": "Zulage Bahnübergangsposten, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.04.0020",
+        "kurztext": "Zulage Bahnübergangsposten, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.04.0030",
+      "section": "03.04. Bahnübergangsposten",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.04.0030. Zulage Bahnübergangsposten, Nachtarbeit",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.04.0030.\nZulage Bahnübergangsposten, Nachtarbeit MLV-SLE_03040030\nVerrechnungssatz als Zulage bei Nachtarbeit,\nBahnübergangsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.04.0030",
+        "kurztext": "Zulage Bahnübergangsposten, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.04.0030",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.04.0030. Zulage Bahnübergangsposten, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.04.0040",
+      "section": "03.04. Bahnübergangsposten",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.04.0040. Zulage Bahnübergangsposten, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.04.0040.\nZulage Bahnübergangsposten, Sonntag MLV-SLE_03040040\n Verrechnungssatz als Zulage bei Arbeiten an Sonntagen\nBahnübergansposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.04.0040",
+        "kurztext": "Zulage Bahnübergangsposten, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.04.0040",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.04.0040. Zulage Bahnübergangsposten, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.04.0050",
+      "section": "03.04. Bahnübergangsposten",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.04.0050. Zulage Bahnübergangsposten, Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.04.0050.\nZulage Bahnübergangsposten, Feiertag MLV-SLE_03040050\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen, Bahnübergangsposten.\n1,000 h\n.........................\n.........................\nBahnübergangsposten\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "03.04.0050",
+        "kurztext": "Zulage Bahnübergangsposten, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.04.0050",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.04.0050. Zulage Bahnübergangsposten, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.04. Bahnübergangsposten",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0010",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0010. Einsatz Bahnübergangshilfsposten",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0010.\nEinsatz Bahnübergangshilfsposten MLV-SLE_03050010\nStundenverrechnungssatz je Arbeitsstunde,\nBahnübergangshilfsposten (HP).\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0010",
+        "kurztext": "Einsatz Bahnübergangshilfsposten",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0010",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0010. Einsatz Bahnübergangshilfsposten",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0020",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0020. Zulage Bahnübergangshilfsposten, Nebenkosten",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0020.\nZulage Bahnübergangshilfsposten, Nebenkosten MLV-SLE_03050020\nVerrechnungssatz als Zulage für Nebenkosten,\nBahnübergangshilfsposten.\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0020",
+        "kurztext": "Zulage Bahnübergangshilfsposten, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0020",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0020. Zulage Bahnübergangshilfsposten, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0030",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0030. Zulage Bahnübergangshilfsposten, Nachtarbeit",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0030.\nZulage Bahnübergangshilfsposten, Nachtarbeit MLV-SLE_03050030\nVerrechnungssatz als Zulage bei Nachtarbeit,\nBahnübergangshilfsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0030",
+        "kurztext": "Zulage Bahnübergangshilfsposten, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0030",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0030. Zulage Bahnübergangshilfsposten, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0040",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0040. Zulage Bahnübergangshilfsposten, Sonntag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0040.\nZulage Bahnübergangshilfsposten, Sonntag MLV-SLE_03050040\nVerrechnungssatz als Zulage bei Arbeiten an Sonntagen,\nBahnübergangshilfsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0040",
+        "kurztext": "Zulage Bahnübergangshilfsposten, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0040",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0040. Zulage Bahnübergangshilfsposten, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0050",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0050. Zulage Bahnübergangshilfsposten, Feiertag",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0050.\nZulage Bahnübergangshilfsposten, Feiertag MLV-SLE_03050050\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen, Bahnübergangshilfsposten.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0050",
+        "kurztext": "Zulage Bahnübergangshilfsposten, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0050",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0050. Zulage Bahnübergangshilfsposten, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0060",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0060. MobSi Grundposition, auf-u. abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0060.\nMobSi Grundposition, auf-u. abbauen MLV-SLE_03050060\n Grundposition für freigegebene mobile Sicherungsanlage\n(MobSi) auf- und abbauen, als technisches Hilfsmittel\n zur Unterstützung für Bahnübergangsposten zur Sicherung\nvon Bahnübergängen,\nbestehend aus 2 Schrankenantrieben mit Halbschranke\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\nbis 5,5 m, dazu je Schrankenantrieb 2 Andreaskreuze\nund 2 Lichtsignale (Lichtzeichen gelb/rot),\neinschl. Ortsbegehung, Planung, Inbetriebnahme.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0060",
+        "kurztext": "MobSi Grundposition, auf-u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0060",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0060. MobSi Grundposition, auf-u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0070",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0070. MobSi Grundposition, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0070.\nMobSi Grundposition, vorhalten MLV-SLE_03050070\nGrundposition für mobile Sicherungsanlage (MobSi)\nvorhalten, als technisches Hilfsmittel zur\n Unterstützung für Bahnübergangsposten zur Sicherung von\nBahnübergängen, bestehend aus 2 Schrankenantrieben mit\nHalbschranke bis 5,5 m, dazu je 2 Andreaskreuze und 2\nLichtsignale (Lichtzeichen gelb/rot),\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0070",
+        "kurztext": "MobSi Grundposition, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0070",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0070. MobSi Grundposition, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0080",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0080. MobSi zusätzl. Schrankenantrieb, auf- u. abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0080.\nMobSi zusätzl. Schrankenantrieb, auf- u. abbauen MLV-SLE_03050080\n Zulage auf Grundposition mobile Sicherungsanlage\n(MobSi) auf- und abbauen, zusätzlicher Schrankenantrieb\nbestehend aus 1 Schrankenantrieb mit Halbschranke bis\n5,5 m.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0080",
+        "kurztext": "MobSi zusätzl. Schrankenantrieb, auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0080",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0080. MobSi zusätzl. Schrankenantrieb, auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0090",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0090. MobSi zusätzlicher Schrankenantrieb, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0090.\nMobSi zusätzlicher Schrankenantrieb, vorhalten MLV-SLE_03050090\n Zulage auf Grundposition mobile Sicherungsanlage\n(MobSi) vorhalten, für zusätzlicher Schrankenantrieb,\nbestehend aus: 1 Schrankenantrieb mit Halbschranke bis\n5,5 m,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0090",
+        "kurztext": "MobSi zusätzlicher Schrankenantrieb, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0090",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0090. MobSi zusätzlicher Schrankenantrieb, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0100",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0100. MobSi zusätzliches Lichtzeichen, auf- u. abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0100.\nMobSi zusätzliches Lichtzeichen, auf- u. abbauen MLV-SLE_03050100\n Zulage auf Grundposition mobile Sicherungsanlage\n(MobSi) auf- und abbauen, zusätzliches Lichtzeichen\nbestehend aus 1 Andreaskreuz und 1 Lichtsignal\n(Lichtzeichen gelb/rot).\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0100",
+        "kurztext": "MobSi zusätzliches Lichtzeichen, auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0100",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0100. MobSi zusätzliches Lichtzeichen, auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0110",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0110. MobSi zusätzliches Lichtzeichen, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0110.\nMobSi zusätzliches Lichtzeichen, vorhalten MLV-SLE_03050110\n Zulage auf Grundposition mobile Sicherungsanlage\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\n(MobSi) vorhalten, für zusätzliches Lichtzeichen,\nbestehend aus:\n1 Andreaskreuz u. 1 Lichtsignal (Lichtzeichen\ngelb/rot),\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0110",
+        "kurztext": "MobSi zusätzliches Lichtzeichen, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0110",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0110. MobSi zusätzliches Lichtzeichen, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0120",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0120. MobSi zusätzliche Steuereinheit, auf- u. abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0120.\nMobSi zusätzliche Steuereinheit, auf- u. abbauen MLV-SLE_03050120\n Zulage auf Grundposition mobile Sicherungsanlage\n(MobSi) auf- und abbauen, zusätzliche Steuereinheit\ngem. Herstellerangaben, bestehend aus 1 Steuereinheit\nbei Erweiterung der Anlage.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0120",
+        "kurztext": "MobSi zusätzliche Steuereinheit, auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0120",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0120. MobSi zusätzliche Steuereinheit, auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0130",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0130. MobSi zusätzliche Steuereinheit, vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0130.\nMobSi zusätzliche Steuereinheit, vorhalten MLV-SLE_03050130\n Zulage auf Grundposition mobile Sicherungsanlage\n(MobSi) vorhalten, für zusätzliche Steuereinheit,\nbestehend aus:\n1 Steuereinheit bei Erweiterung der Anlage,\n(Abrechnung:\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0130",
+        "kurztext": "MobSi zusätzliche Steuereinheit, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0130",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0130. MobSi zusätzliche Steuereinheit, vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0140",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0140. MobSi Betriebsstoffe",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0140.\nMobSi Betriebsstoffe MLV-SLE_03050140\n Verrechnungssatz für die zur Betreibung der mobilen\nSicherungsanlage (MobSi) erforderlichen Betriebsstoffe.\n(Abrechnung: Einsatztage MobSi (d)).\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0140",
+        "kurztext": "MobSi Betriebsstoffe",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0140",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0140. MobSi Betriebsstoffe",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0150",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0150. NWS BÜP auf- u. abbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0150.\nNWS BÜP auf- u. abbauen MLV-SLE_03050150\nNachwarnsystem für Bahnübergangsposten (NWS BÜP) zur\n technischen Unterstützung der ersatzweisen Sicherung\nvon Bahnübergängen durch BÜP auf- und abbauen, einschl.\nOrtsbegehung, Planung, Inbetriebnahme eines von der DB\nNetz AG freigegebene Nachwarnsystem.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0150",
+        "kurztext": "NWS BÜP auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0150",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0150. NWS BÜP auf- u. abbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0160",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0160. NWS BÜP vorhalten u. einsetzen",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0160.\nNWS BÜP vorhalten u. einsetzen MLV-SLE_03050160\nNachwarnsystem für Bahnübergangsposten (NWS BÜP)\n vorhalten und mittels Energieversorgung betreiben\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\n(Abrechnung:\nHinweis: Das Betreiben des Nachwarnsystem erfolgt über das\nBÜP-Personal.\n1,000 d\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0160",
+        "kurztext": "NWS BÜP vorhalten u. einsetzen",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0160",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0160. NWS BÜP vorhalten u. einsetzen",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0170",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0170. NWS BÜP, techn. Detektion ein- u. ausbauen",
+      "menge": 1.0,
+      "einheit": "St",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0170.\nNWS BÜP, techn. Detektion ein- u. ausbauen MLV-SLE_03050170\nNachwarnsystem BÜP (NWS BÜP), techn. Detektion ein- u.\nausbauen, Notwendige technische Detektion zur Ein- oder\nAusschaltung, gemäß der Nachwarnsystem-Planung,\ntechnische Funktionsabnahme für jeweils eine Ein- oder\nAusschaltung.\n1,000 St\n.........................\n.........................",
+      "baseline": {
+        "position": "03.05.0170",
+        "kurztext": "NWS BÜP, techn. Detektion ein- u. ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0170",
+        "kurztext": "DB Netz/60, TLK-Nr.: 03.05.0170. NWS BÜP, techn. Detektion ein- u. ausbauen",
+        "menge": 1.0,
+        "einheit": "St",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.05.0180",
+      "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+      "kurztext": "Nachwarnsystem BÜP (NWS BÜP), technische Detektion vorhalten",
+      "menge": 1.0,
+      "einheit": "d",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.05.0180.\nNWS BÜP, techn. Detektion vorhalten MLV-SLE_03050180\nNachwarnsystem BÜP (NWS BÜP), technische Detektion\nvorhalten,\n(Abrechnung:\n1,000 d\n.........................\n.........................\nBahnübergangshilfsposten, Mobsi..\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR",
+      "baseline": {
+        "position": "03.05.0180",
+        "kurztext": "NWS BÜP, techn. Detektion vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.05.0180",
+        "kurztext": "Nachwarnsystem BÜP (NWS BÜP), technische Detektion vorhalten",
+        "menge": 1.0,
+        "einheit": "d",
+        "section": "03.05. Bahnübergangshilfsposten, Mobsi, Nachwarnung",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.06.0010",
+      "section": "03.06. Helfer im Bahnbetrieb",
+      "kurztext": "Stundenverrechnungssatz je Arbeitsstunde, Helfer im Bahnbetrieb.",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.06.0010.\nEinsatz Helfer im Bahnbetrieb MLV-SLE_03060010\nStundenverrechnungssatz je Arbeitsstunde,\nHelfer im Bahnbetrieb.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.06.0010",
+        "kurztext": "Einsatz Helfer im Bahnbetrieb",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.06.0010",
+        "kurztext": "Stundenverrechnungssatz je Arbeitsstunde, Helfer im Bahnbetrieb.",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.06.0020",
+      "section": "03.06. Helfer im Bahnbetrieb",
+      "kurztext": "Verrechnungssatz als Zulage für Nebenkosten, Helfer im Bahnbetrieb.",
+      "menge": 1.0,
+      "einheit": "ZSS",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.06.0020.\nZulage Helfer im Bahnbetrieb, Nebenkosten MLV-SLE_03060020\nVerrechnungssatz als Zulage für Nebenkosten,\nHelfer im Bahnbetrieb.\n(Abrechnung: Anzahl Mitarbeiter X Anzahl Schichten,\nSchichten bis 10 Stunden).\n1,000 ZSS\n.........................\n.........................",
+      "baseline": {
+        "position": "03.06.0020",
+        "kurztext": "Zulage Helfer im Bahnbetrieb, Nebenkosten",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.06.0020",
+        "kurztext": "Verrechnungssatz als Zulage für Nebenkosten, Helfer im Bahnbetrieb.",
+        "menge": 1.0,
+        "einheit": "ZSS",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.06.0030",
+      "section": "03.06. Helfer im Bahnbetrieb",
+      "kurztext": "Verrechnungssatz als Zulage bei Nachtarbeit, Helfer im Bahnbetrieb.",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.06.0030.\nZulage Helfer im Bahnbetrieb, Nachtarbeit MLV-SLE_03060030\nVerrechnungssatz als Zulage bei Nachtarbeit,\nHelfer im Bahnbetrieb.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.06.0030",
+        "kurztext": "Zulage Helfer im Bahnbetrieb, Nachtarbeit",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.06.0030",
+        "kurztext": "Verrechnungssatz als Zulage bei Nachtarbeit, Helfer im Bahnbetrieb.",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.06.0040",
+      "section": "03.06. Helfer im Bahnbetrieb",
+      "kurztext": "Verrechnungssatz als Zulage bei Arbeiten an Sonntagen Helfer im Bahnbetrieb.",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.06.0040.\nZulage Helfer im Bahnbetrieb, Sonntag MLV-SLE_03060040\n Verrechnungssatz als Zulage bei Arbeiten an Sonntagen\nHelfer im Bahnbetrieb.\n1,000 h\n.........................\n.........................",
+      "baseline": {
+        "position": "03.06.0040",
+        "kurztext": "Zulage Helfer im Bahnbetrieb, Sonntag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.06.0040",
+        "kurztext": "Verrechnungssatz als Zulage bei Arbeiten an Sonntagen Helfer im Bahnbetrieb.",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "03.06.0050",
+      "section": "03.06. Helfer im Bahnbetrieb",
+      "kurztext": "Verrechnungssatz als Zulage bei Arbeiten an gesetzlichen Feiertagen, Helfer im Bahnbetrieb.",
+      "menge": 1.0,
+      "einheit": "h",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 03.06.0050.\nZulage Helfer im Bahnbetrieb, Feiertag MLV-SLE_03060050\n Verrechnungssatz als Zulage bei Arbeiten an\ngesetzlichen Feiertagen,\nHelfer im Bahnbetrieb.\n1,000 h\n.........................\n.........................\nHelfer im Bahnbetrieb\n.........................\nBauaffine Dienstleistungen\n.........................\n60\nMenge ME\nEinheitspreis\nGesamtbetrag\nin EUR\nin EUR\n04.\nMobile Lärmschutzwand",
+      "baseline": {
+        "position": "03.06.0050",
+        "kurztext": "Zulage Helfer im Bahnbetrieb, Feiertag",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "03.06.0050",
+        "kurztext": "Verrechnungssatz als Zulage bei Arbeiten an gesetzlichen Feiertagen, Helfer im Bahnbetrieb.",
+        "menge": 1.0,
+        "einheit": "h",
+        "section": "03.06. Helfer im Bahnbetrieb",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "04.01.0010",
+      "section": "04.01. Mobile Lärmschutzwand",
+      "kurztext": "Mobile Lärmschutzwand mit DB-Zulassung auf- und abbauen",
+      "menge": 1.0,
+      "einheit": "m",
+      "flags": [],
+      "needs_review": false,
+      "source_text": "DB Netz/60, TLK-Nr.: 04.01.0010.\nMobile Lärmschutzwand auf-/abbauen MLV-SLE_04010010\nMobile Lärmschutzwand mit DB-Zulassung auf- und\nabbauen,\nSystem:'...............................',\nLärmreduktion:'...............................',\n(Abrechnung: Länge mobile Lärmschutzwand (m)).\n1,000 m\n.........................\n.........................",
+      "baseline": {
+        "position": "04.01.0010",
+        "kurztext": "Mobile Lärmschutzwand auf-/abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "04.01. Mobile Lärmschutzwand",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "04.01.0010",
+        "kurztext": "Mobile Lärmschutzwand mit DB-Zulassung auf- und abbauen",
+        "menge": 1.0,
+        "einheit": "m",
+        "section": "04.01. Mobile Lärmschutzwand",
+        "source": "llm"
+      }
+    },
+    {
+      "position": "04.01.0020",
+      "section": "04.01. Mobile Lärmschutzwand",
+      "kurztext": "Mobile Lärmschutzwand mit DB-Zulassung vorhalten und betreiben",
+      "menge": 1.0,
+      "einheit": "md",
+      "flags": [
+        "unit_not_allowed"
+      ],
+      "needs_review": true,
+      "source_text": "DB Netz/60, TLK-Nr.: 04.01.0020.\nMobile Lärmschutzwand vorhalten u. betreiben MLV-SLE_04010020\nMobile Lärmschutzwand mit DB-Zulassung vorhalten und\nbetreiben,\n(Abrechnung:\nLänge mobile Lärmschutzwand (m) x Anzahl Tage = (md)).\n1,000 md\n.........................\n.........................\nMobile Lärmschutzwand\n.........................\nMobile Lärmschutzwand\n.........................\n Zusammenstellung\n60\nBetrag in EUR\n01.\n Sicherungsaufsicht und Sicherungspersonal\n\n.........................\n\n.........................\n\n.........................\n\n.........................\nSicherungsaufsicht und Sicherun..\n .........................\n Zusammenstellung\n60\nBetrag in EUR\n02.\n technische Sicherung\n\n.........................\n\n.........................\n\n.........................\n\n.........................\n\n.........................\n\n.........................\ntechnische Sicherung\n .........................\n Zusammenstellung\n60\nBetrag in EUR\n03.\n Bauaffine Dienstleistungen\n\n.........................\n\n.........................\n\n.........................\n\n.........................\n\n.........................\n\n.........................\nBauaffine Dienstleistungen\n .........................\n Zusammenstellung\n60\nBetrag in EUR\n04.\n Mobile Lärmschutzwand\n\n.........................\nMobile Lärmschutzwand\n .........................\n Zusammenstellung\n60\nBetrag in EUR\nLV\n 60\n01.\nSicherungsaufsicht und Sicherungspersonal\n.........................\n02.\ntechnische Sicherung\n.........................\n03.\nBauaffine Dienstleistungen\n.........................\n04.\nMobile Lärmschutzwand\n.........................\n60 MLV Sicherungs-u. bauaff. ..\n .........................\nDas LV besteht aus den Seiten 1 bis 42",
+      "baseline": {
+        "position": "04.01.0020",
+        "kurztext": "Mobile Lärmschutzwand vorhalten u. betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "04.01. Mobile Lärmschutzwand",
+        "source": "baseline"
+      },
+      "llm": {
+        "position": "04.01.0020",
+        "kurztext": "Mobile Lärmschutzwand mit DB-Zulassung vorhalten und betreiben",
+        "menge": 1.0,
+        "einheit": "md",
+        "section": "04.01. Mobile Lärmschutzwand",
+        "source": "llm"
+      }
+    }
+  ]
+}

@@ -84,8 +84,12 @@ export default function PdfUpload({
         );
       }
       const body = await res.json().catch(() => null);
-      if (!res.ok)
-        throw new Error(body?.detail ?? `Server error: HTTP ${res.status}`);
+      if (!res.ok) {
+        const d = body?.detail;
+        throw new Error(
+          typeof d === "string" ? d : `Server error: HTTP ${res.status}`,
+        );
+      }
       onData(body as Results); // the previous result is replaced only here, after success
     } catch (e) {
       onError(e instanceof Error ? e.message : String(e));

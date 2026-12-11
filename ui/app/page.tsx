@@ -2,45 +2,81 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { download, finalRows, toCsv } from "@/lib/export";
-import { flagHint, flagLabel } from "@/lib/flags";
-import PdfUpload from "./PdfUpload";
+import { agreement, summarize } from "@/lib/ai";
+import { flagLabel } from "@/lib/flags";
 import type { Decision, Edit, Results, Row } from "@/lib/types";
+import PdfUpload from "./PdfUpload";
+import Rail from "./components/Rail";
+import Ledger from "./components/Ledger";
 
-const fmt = (m: number | null, u: string | null) =>
-  m === null && u === null ? "–" : `${m ?? "?"} ${u ?? "?"}`;
+type Filter = "needs" | "all" | "differ" | "missed";
 
 function parseResults(text: string): Results {
   const data = JSON.parse(text);
   if (!data || !Array.isArray(data.rows) || !data.stats) {
-    throw new Error("This does not look like a results.json from boq.run");
+    throw new Error("This does not look like a results file from boq.run");
   }
   return data as Results;
 }
 
+async function probe(url: string): Promise<Results | null> {
+  try {
+    const res = await fetch(url);
+    return res.ok ? parseResults(await res.text()) : null;
+  } catch {
+    return null;
+  }
+}
+
+function Explainer() {
+  return (
+    <details className="explainer">
+      <summary>How the AI is used</summary>
+      <ul>
+        <li>
+          Gemini receives the text of each position and must answer in a fixed
+          JSON format: position, short text, quantity and unit.
+        </li>
+        <li>
+          Temperature is 0, so the same text always gives the same answer.
+        </li>
+        <li>
+          Its answer is never taken on trust. A second, rule-based reader
+          extracts the same fields from the same text and the two are compared.
+        </li>
+        <li>
+          Every difference, every position the AI skipped and every position it
+          invented is flagged for you. Rows where both readers agree can be
+          signed off in one click.
+        </li>
+      </ul>
+    </details>
+  );
+}
+
 export default function Page() {
   const [data, setData] = useState<Results | null>(null);
+  const [demo, setDemo] = useState<Results | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [decisions, setDecisions] = useState<Record<string, Decision>>({});
-  const [onlyFlagged, setOnlyFlagged] = useState(true);
+  const [filter, setFilter] = useState<Filter>("needs");
   const [query, setQuery] = useState("");
-  const [flag, setFlag] = useState("");
   const [section, setSection] = useState("");
-  const storageKey = data ? `boq-review:${data.source}` : null;
+  const [runKey, setRunKey] = useState(0); // restarts the one-off line animation for each new result
+  const storageKey = data
+    ? `boq-review:${data.source}:${data.stats.with_llm ? "ai" : "rules"}`
+    : null;
 
-  // Try the default file once; if it is missing, the user can pick a file instead.
+  // Optional files: a results file for local work and a prepared AI example for the public demo.
   useEffect(() => {
-    fetch("/results.json")
-      .then((r) =>
-        r.ok
-          ? r.text()
-          : Promise.reject(new Error(`results.json: HTTP ${r.status}`)),
-      )
-      .then((t) => setData(parseResults(t)))
-      .catch(() => {
-        /* no default results.json*/
+    Promise.all([probe("/results.json"), probe("/demo.json")])
+      .then(([local, example]) => {
+        if (example?.stats.with_llm) setDemo(example);
+        if (local) accept(local);
       })
       .finally(() => setLoading(false));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -62,31 +98,13 @@ export default function Page() {
     }
   }, [decisions, storageKey]);
 
-  const sections = useMemo(
-    () =>
-      [...new Set((data?.rows ?? []).map((r) => r.section))].filter(Boolean),
-    [data],
-  );
-
-  const rows = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    return (data?.rows ?? []).filter(
-      (r) =>
-        (!onlyFlagged || r.needs_review) &&
-        (!flag || r.flags.includes(flag)) &&
-        (!section || r.section === section) &&
-        (!q ||
-          r.position.toLowerCase().includes(q) ||
-          r.kurztext.toLowerCase().includes(q)),
-    );
-  }, [data, onlyFlagged, flag, section, query]);
-
   function accept(results: Results) {
     setData(results);
     setError(null);
-    setFlag("");
+    setFilter(results.stats.needs_review > 0 ? "needs" : "all");
     setSection("");
     setQuery("");
+    setRunKey((k) => k + 1);
   }
 
   async function onFile(file: File | undefined) {
@@ -98,82 +116,227 @@ export default function Page() {
     }
   }
 
-  if (loading)
-    return (
-      <main>
-        <p className="muted">Loading…</p>
-      </main>
-    );
+  const summary = useMemo(
+    () => (data ? summarize(data, decisions) : null),
+    [data, decisions],
+  );
+  const withAi = data?.stats.with_llm ?? false;
 
-  if (!data)
-    return (
-      <main>
-        <h1>BoQ review</h1>
-        <p>Upload a Leistungsverzeichnis (PDF) to extract its positions.</p>
-        <PdfUpload
-          onStart={() => setError(null)}
-          onData={accept}
-          onError={setError}
-        />
-        {error && (
-          <p className="error">{error} The previous result is still shown.</p>
-        )}
-        <p className="muted">
-          Or open a results file created with <code>python -m boq.run</code>:
-        </p>
-        <input
-          type="file"
-          accept="application/json,.json"
-          onChange={(e) => onFile(e.target.files?.[0])}
-        />
-      </main>
-    );
+  const sections = useMemo(
+    () =>
+      [...new Set((data?.rows ?? []).map((r) => r.section))].filter(Boolean),
+    [data],
+  );
 
-  const flaggedTotal = data.rows.filter((r) => r.needs_review).length;
-  const reviewedFlagged = data.rows.filter(
-    (r) => r.needs_review && decisions[r.position],
-  ).length;
-  const pct = flaggedTotal
-    ? Math.round((reviewedFlagged / flaggedTotal) * 100)
-    : 100;
+  const rows = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return (data?.rows ?? []).filter((r) => {
+      const a = agreement(r, withAi);
+      const byFilter =
+        filter === "all" ||
+        (filter === "needs" && r.needs_review) ||
+        (filter === "differ" && (a === "disagree" || a === "ai_extra")) ||
+        (filter === "missed" && a === "ai_missed");
+      return (
+        byFilter &&
+        (!section || r.section === section) &&
+        (!q ||
+          r.position.toLowerCase().includes(q) ||
+          r.kurztext.toLowerCase().includes(q))
+      );
+    });
+  }, [data, filter, section, query, withAi]);
+
+  const agreedOpen = useMemo(
+    () =>
+      (data?.rows ?? []).filter(
+        (r) =>
+          agreement(r, withAi) === "agree" &&
+          !r.needs_review &&
+          !decisions[r.position],
+      ),
+    [data, decisions, withAi],
+  );
+
   const decide = (row: Row, status: Decision["status"], edit: Edit) =>
     setDecisions((d) => ({ ...d, [row.position]: { status, edit } }));
   const undo = (pos: string) =>
     setDecisions((d) => {
-      const { [pos]: _, ...rest } = d;
+      const { [pos]: _removed, ...rest } = d;
       return rest;
     });
+  const signOffAgreed = () =>
+    setDecisions((d) => {
+      const next = { ...d };
+      for (const r of agreedOpen) {
+        next[r.position] = {
+          status: "confirmed",
+          edit: { menge: r.menge, einheit: r.einheit },
+        };
+      }
+      return next;
+    });
+
+  const topbar = (
+    <header className="topbar">
+      <span className="brand">BoQ Extractor</span>
+      <span className={withAi ? "mode mode-ai" : "mode"}>
+        {!data
+          ? "AI-assisted review"
+          : withAi
+            ? "✦ Gemini AI reader on"
+            : "Rules reader only"}
+      </span>
+    </header>
+  );
+
+  if (loading)
+    return (
+      <div className="shell">
+        {topbar}
+        <p className="muted">Loading…</p>
+      </div>
+    );
+
+  if (!data)
+    return (
+      <div className="shell">
+        {topbar}
+        <section className="hero">
+          <h1>Bills of quantities, read twice</h1>
+          <p className="lede">
+            A rules reader and Gemini AI each extract every position from a
+            German Leistungsverzeichnis. Where they disagree, you decide.
+          </p>
+        </section>
+        <Rail summary={null} />
+        <Explainer />
+        <section className="intake-panel">
+          <h2>Try it on a document</h2>
+          <PdfUpload
+            demoAvailable={Boolean(demo)}
+            onStart={() => setError(null)}
+            onData={accept}
+            onError={setError}
+          />
+          {error && <p className="error">{error}</p>}
+          {demo && (
+            <div className="demo-row">
+              <button className="ai" onClick={() => accept(demo)}>
+                ✦ Open the AI example
+              </button>
+              <span className="muted small">
+                Gemini output for {demo.source}, prepared in advance.
+              </span>
+            </div>
+          )}
+          <p className="muted small">
+            Already have a results file?{" "}
+            <label className="textlink">
+              Open it
+              <input
+                type="file"
+                accept="application/json,.json"
+                onChange={(e) => onFile(e.target.files?.[0])}
+              />
+            </label>
+          </p>
+        </section>
+      </div>
+    );
+
+  const flaggedLeft = (summary?.flagged ?? 0) - (summary?.signed ?? 0);
+  const filters: { id: Filter; label: string; n: number; show: boolean }[] = [
+    {
+      id: "needs",
+      label: "Needs review",
+      n: summary?.flagged ?? 0,
+      show: true,
+    },
+    {
+      id: "differ",
+      label: "AI differs",
+      n: (summary?.disagree ?? 0) + (summary?.aiExtra ?? 0),
+      show: withAi,
+    },
+    {
+      id: "missed",
+      label: "AI skipped",
+      n: summary?.aiMissed ?? 0,
+      show: withAi,
+    },
+    { id: "all", label: "All positions", n: summary?.total ?? 0, show: true },
+  ];
 
   return (
-    <main>
-      <h1>BoQ review — {data.source}</h1>
-      <p className="muted">
-        {data.stats.positions} positions · {flaggedTotal} flagged ·{" "}
-        {data.stats.with_llm ? "baseline + LLM" : "baseline only"}
-      </p>
-      <div className="progress" title={`${reviewedFlagged} of ${flaggedTotal}`}>
-        <div className="progress-fill" style={{ width: `${pct}%` }} />
-      </div>
-      <p className="muted">
-        Reviewed {reviewedFlagged} of {flaggedTotal} flagged positions ({pct}%)
-      </p>
+    <div className="shell">
+      {topbar}
+      <section className="titlebar">
+        <div>
+          <h1>{data.source}</h1>
+          <p className="muted">
+            {summary?.total} positions
+            {withAi
+              ? `, ${summary?.agree} where both readers agree, ${(summary?.disagree ?? 0) + (summary?.aiExtra ?? 0) + (summary?.aiMissed ?? 0)} where they do not`
+              : ", read by the rules reader only"}
+          </p>
+        </div>
+        <PdfUpload
+          demoAvailable={Boolean(demo)}
+          onStart={() => setError(null)}
+          onData={accept}
+          onError={setError}
+          label="Upload another PDF"
+        />
+      </section>
 
-      <div className="bar">
+      <div key={runKey} className="rail-run">
+        <Rail summary={summary} source={data.source} />
+      </div>
+
+      {!withAi && (
+        <p className="banner">
+          This result comes from the rules reader only, so the AI column stays
+          empty.
+          {demo && (
+            <>
+              {" "}
+              <button className="ai" onClick={() => accept(demo)}>
+                ✦ Open the AI example
+              </button>
+            </>
+          )}
+        </p>
+      )}
+      <Explainer />
+
+      <div className="toolbar">
+        <div className="seg" role="group" aria-label="Filter positions">
+          {filters
+            .filter((f) => f.show)
+            .map((f) => (
+              <button
+                key={f.id}
+                className={filter === f.id ? "on" : ""}
+                aria-pressed={filter === f.id}
+                onClick={() => setFilter(f.id)}
+              >
+                {f.label} <span className="count">{f.n}</span>
+              </button>
+            ))}
+        </div>
         <input
           className="search"
           placeholder="Search number or text"
+          aria-label="Search positions"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
-        <select value={flag} onChange={(e) => setFlag(e.target.value)}>
-          <option value="">All reasons</option>
-          {Object.entries(data.stats.flags).map(([f, n]) => (
-            <option key={f} value={f}>
-              {flagLabel(f)} ({n})
-            </option>
-          ))}
-        </select>
-        <select value={section} onChange={(e) => setSection(e.target.value)}>
+        <select
+          value={section}
+          onChange={(e) => setSection(e.target.value)}
+          aria-label="Section"
+        >
           <option value="">All sections</option>
           {sections.map((s) => (
             <option key={s} value={s}>
@@ -181,30 +344,28 @@ export default function Page() {
             </option>
           ))}
         </select>
-        <label>
-          <input
-            type="checkbox"
-            checked={onlyFlagged}
-            onChange={(e) => setOnlyFlagged(e.target.checked)}
-          />{" "}
-          only rows needing review
-        </label>
+        {Object.keys(data.stats.flags).length > 0 && (
+          <span className="muted small">
+            {Object.entries(data.stats.flags)
+              .map(([f, n]) => `${flagLabel(f)} ${n}`)
+              .join(", ")}
+          </span>
+        )}
       </div>
-      <div className="bar">
-        <PdfUpload
-          onStart={() => setError(null)}
-          onData={accept}
-          onError={setError}
-          label="Upload another PDF"
-        />
-        <label className="filebtn">
-          Open results.json
-          <input
-            type="file"
-            accept="application/json,.json"
-            onChange={(e) => onFile(e.target.files?.[0])}
-          />
-        </label>
+
+      <div className="toolbar">
+        {withAi && agreedOpen.length > 0 && (
+          <button className="ai" onClick={signOffAgreed}>
+            Sign off the {agreedOpen.length} positions where both readers agree
+          </button>
+        )}
+        <span className="muted">
+          {flaggedLeft === 0
+            ? "Every flagged position is done."
+            : `${flaggedLeft} flagged positions left.`}{" "}
+          Showing {rows.length} of {data.rows.length}.
+        </span>
+        <span className="spacer" />
         <button
           onClick={() =>
             download(
@@ -214,7 +375,7 @@ export default function Page() {
             )
           }
         >
-          Export CSV
+          Download CSV
         </button>
         <button
           className="primary"
@@ -226,157 +387,21 @@ export default function Page() {
             )
           }
         >
-          Export JSON
+          Download JSON
         </button>
-        <span className="muted">
-          Showing {rows.length} of {data.rows.length}
-        </span>
       </div>
-      {error && <p className="error">{error}</p>}
-
-      <table>
-        <thead>
-          <tr>
-            <th>Position</th>
-            <th>Text</th>
-            <th>Menge</th>
-            <th>ME</th>
-            <th>Why flagged</th>
-            <th></th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <RowView
-              key={`${data.source}:${r.position}`}
-              row={r}
-              decision={decisions[r.position]}
-              onDecide={decide}
-              onUndo={undo}
-            />
-          ))}
-        </tbody>
-      </table>
-      {rows.length === 0 && <p className="muted">Nothing to show.</p>}
-    </main>
-  );
-}
-
-// Marks quantity lines like "120,5 m3 ......... ........." inside the original text.
-function SourceText({ text }: { text: string }) {
-  const parts = text.split(/(^.*\d\s+\S+\s+\.{5,}.*$)/m);
-  return (
-    <pre className="source">
-      {parts.map((p, i) =>
-        i % 2 === 1 ? <mark key={i}>{p}</mark> : <span key={i}>{p}</span>,
+      {error && (
+        <p className="error">{error} The previous result is still shown.</p>
       )}
-    </pre>
-  );
-}
 
-function RowView({
-  row,
-  decision,
-  onDecide,
-  onUndo,
-}: {
-  row: Row;
-  decision?: Decision;
-  onDecide: (row: Row, s: Decision["status"], e: Edit) => void;
-  onUndo: (pos: string) => void;
-}) {
-  const current: Edit = decision?.edit ?? {
-    menge: row.menge,
-    einheit: row.einheit,
-  };
-  const [menge, setMenge] = useState(
-    current.menge === null ? "" : String(current.menge),
-  );
-  const [einheit, setEinheit] = useState(current.einheit ?? "");
-  const [open, setOpen] = useState(false);
-
-  const parsed = (): Edit => {
-    const n = menge.trim() === "" ? null : Number(menge.replace(",", "."));
-    return {
-      menge: n !== null && Number.isNaN(n) ? null : n,
-      einheit: einheit.trim() === "" ? null : einheit.trim(),
-    };
-  };
-  const invalid =
-    menge.trim() !== "" && Number.isNaN(Number(menge.replace(",", ".")));
-  const changed = () => {
-    const p = parsed();
-    return p.menge !== row.menge || p.einheit !== row.einheit;
-  };
-  const cls = decision ? decision.status : row.needs_review ? "flagged" : "";
-
-  return (
-    <>
-      <tr className={cls}>
-        <td className="pos">
-          {row.position}
-          <div className="muted">{row.section}</div>
-        </td>
-        <td>
-          {row.kurztext}
-          {row.source_text && (
-            <div>
-              <button className="link" onClick={() => setOpen(!open)}>
-                {open ? "Hide original text" : "Show original text"}
-              </button>
-            </div>
-          )}
-        </td>
-        <td>
-          <input
-            className={invalid ? "num bad" : "num"}
-            value={menge}
-            onChange={(e) => setMenge(e.target.value)}
-            inputMode="decimal"
-          />
-        </td>
-        <td>
-          <input
-            className="unit"
-            value={einheit}
-            onChange={(e) => setEinheit(e.target.value)}
-          />
-        </td>
-        <td>
-          {row.flags.map((f) => (
-            <span key={f} className="chip" title={flagHint(f)}>
-              {flagLabel(f)}
-            </span>
-          ))}
-          {row.baseline && row.llm && (
-            <div className="diff">
-              regex: {fmt(row.baseline.menge, row.baseline.einheit)} · LLM:{" "}
-              {fmt(row.llm.menge, row.llm.einheit)}
-            </div>
-          )}
-        </td>
-        <td>
-          {decision ? (
-            <button onClick={() => onUndo(row.position)}>Undo</button>
-          ) : (
-            <button
-              disabled={invalid}
-              onClick={() =>
-                onDecide(row, changed() ? "edited" : "confirmed", parsed())
-              }
-            >
-              {changed() ? "Save edit" : "Confirm"}
-            </button>
-          )}
-        </td>
-      </tr>
-      {open && row.source_text && (
-        <tr className="sourcerow">
-          <td colSpan={6}>
-            <SourceText text={row.source_text} />
-          </td>
-        </tr>
-      )}
-    </>
+      <Ledger
+        rows={rows}
+        decisions={decisions}
+        withAi={withAi}
+        onDecide={decide}
+        onUndo={undo}
+        sourceKey={`${data.source}:${withAi}`}
+      />
+    </div>
   );
 }

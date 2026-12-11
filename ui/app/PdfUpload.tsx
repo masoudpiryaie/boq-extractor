@@ -9,6 +9,7 @@ const MAX_MB = Number(process.env.NEXT_PUBLIC_MAX_UPLOAD_MB ?? 10);
 type Server = "checking" | "ready" | "down";
 
 type Props = {
+  demoAvailable?: boolean;
   onStart?: () => void;
   onData: (data: Results) => void;
   onError: (message: string) => void;
@@ -16,13 +17,14 @@ type Props = {
 };
 
 export default function PdfUpload({
+  demoAvailable = false,
   onStart,
   onData,
   onError,
   label = "Upload PDF",
 }: Props) {
   const [busy, setBusy] = useState(false);
-  const [useLlm, setUseLlm] = useState(false); // Gemini is always off unless the user ticks the box
+  const [useLlm, setUseLlm] = useState(false); // Gemini is always off unless the user turns it on
   const [llmAvailable, setLlmAvailable] = useState(false);
   const [server, setServer] = useState<Server>("checking");
   const [slow, setSlow] = useState(false);
@@ -99,47 +101,58 @@ export default function PdfUpload({
   }
 
   return (
-    <div className="upload">
-      <label className={busy ? "filebtn primary disabled" : "filebtn primary"}>
-        {busy ? "Processing…" : label}
-        <input
-          type="file"
-          accept="application/pdf,.pdf"
-          disabled={busy}
-          onChange={(e) => {
-            upload(e.target.files?.[0]);
-            e.target.value = ""; // allow picking the same file again
-          }}
-        />
-      </label>
-      <span className="muted">PDF, up to {MAX_MB} MB</span>
-      {llmAvailable && (
-        <label>
+    <div className="intake">
+      <div className="intake-row">
+        <label
+          className={busy ? "filebtn primary disabled" : "filebtn primary"}
+        >
+          {busy ? "Processing…" : label}
           <input
-            type="checkbox"
-            checked={useLlm}
+            type="file"
+            accept="application/pdf,.pdf"
             disabled={busy}
-            onChange={(e) => setUseLlm(e.target.checked)}
-          />{" "}
-          also run the LLM (Gemini)
+            onChange={(e) => {
+              upload(e.target.files?.[0]);
+              e.target.value = ""; // allow picking the same file again
+            }}
+          />
         </label>
+        <span className="muted">PDF, up to {MAX_MB} MB</span>
+      </div>
+      <label className={llmAvailable ? "switch" : "switch switch-off"}>
+        <input
+          type="checkbox"
+          checked={useLlm && llmAvailable}
+          disabled={busy || !llmAvailable}
+          onChange={(e) => setUseLlm(e.target.checked)}
+        />
+        <span className="track" aria-hidden />
+        <span>
+          <span aria-hidden>✦</span> Also run Gemini AI on this file
+        </span>
+      </label>
+      {!llmAvailable && server === "ready" && (
+        <p className="muted small">
+          Switched off on this public demo to protect the free Gemini quota.
+          {demoAvailable ? " The AI example shows what it produces." : ""}
+        </p>
       )}
       {server === "checking" && slow && !busy && (
-        <span className="notice">
+        <p className="notice">
           The server is starting (free hosting). This can take up to a minute.
-        </span>
+        </p>
       )}
       {server === "down" && (
-        <span className="error">
+        <p className="error">
           The server is not answering. It may still be waking up: try again in a
           minute.
-        </span>
+        </p>
       )}
       {busy && (
-        <span className="notice">
+        <p className="notice">
           Processing… if the server was asleep, the first upload can take about
           a minute longer.
-        </span>
+        </p>
       )}
     </div>
   );

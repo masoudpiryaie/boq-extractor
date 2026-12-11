@@ -10,7 +10,7 @@ import pymupdf
 def read_pages(path: str) -> list[str]:
     data = Path(path).read_bytes()
     with pymupdf.open(stream=data, filetype="pdf") as doc:
-        return [page.get_text("text") for page in doc]lambda
+        return [page.get_text("text") for page in doc]
 
 if __name__ == "__main__":
     # Debug helper: python -m boq.pdf_text data/file.pdf out/raw.txt
